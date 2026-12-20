@@ -44,7 +44,8 @@ def decode(path):
 def build_vo(TL, N):
     vo = np.zeros(N)
     for seg in TL['segments']:
-        x = hp(decode(os.path.join(ROOT, 'audio', 'vo', seg['id'] + '.mp3')), 70)
+        # narration conformed to the guide timing (production/voice/align_vo.py), same t=0 as the guide take
+        x = hp(decode(os.path.join(ROOT, 'audio', 'vo', seg['id'] + '.flac')), 70)
         l0 = lufs(np.vstack([x, x]))
         x *= db(VO_LUFS - l0)
         i = nsamp(seg['start'])

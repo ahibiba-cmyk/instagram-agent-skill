@@ -1,0 +1,4041 @@
+{
+ "summary": {
+  "phrases": 173,
+  "speech_stretch_range": [
+   0.88,
+   1.12
+  ],
+  "starts_pinned": "157/173",
+  "pinned_start_slip_ms_max": 16.0,
+  "speech_time_stretched_under_5pct": 0.421,
+  "splits_done": 11,
+  "splits_declined": 4,
+  "offset_ms_median_worst_segment": 10.0,
+  "offset_ms_p95_worst_segment": 105.0
+ },
+ "segments": [
+  {
+   "sid": "s01",
+   "guide_len": 15.523,
+   "raw_len": 16.645,
+   "phrases": [
+    {
+     "src": [
+      0.08,
+      1.64
+     ],
+     "dst": [
+      0.13,
+      1.587
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      2.47,
+      5.75
+     ],
+     "dst": [
+      2.18,
+      5.269
+     ],
+     "speech_stretch": [
+      0.88,
+      1.035
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      6.56,
+      6.83
+     ],
+     "dst": [
+      5.88,
+      6.117
+     ],
+     "speech_stretch": [
+      0.88,
+      0.88
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      7.59,
+      8.27
+     ],
+     "dst": [
+      6.88,
+      7.616
+     ],
+     "speech_stretch": [
+      0.975,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      9.41,
+      11.75
+     ],
+     "dst": [
+      8.41,
+      10.833
+     ],
+     "speech_stretch": [
+      0.939,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      12.41,
+      14.85
+     ],
+     "dst": [
+      11.41,
+      13.72
+     ],
+     "speech_stretch": [
+      0.902,
+      1.052
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      15.35,
+      16.44
+     ],
+     "dst": [
+      14.23,
+      15.354
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    }
+   ],
+   "splits": [
+    {
+     "guide_pause": [
+      10.88,
+      11.41
+     ],
+     "matching_point": 12.02,
+     "done": true,
+     "candidates": [
+      {
+       "cut_at": 11.84,
+       "silence_ms": 70,
+       "stretch_left": 1.056,
+       "stretch_right": 0.947
+      },
+      {
+       "cut_at": 12.01,
+       "silence_ms": 40,
+       "stretch_left": 1.056,
+       "stretch_right": 0.947
+      }
+     ],
+     "cut_at": 12.01
+    }
+   ],
+   "speech_seconds": 11.66,
+   "speech_seconds_within_5pct": 4.22,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 90.0,
+    "offset_ms_max": 170.0,
+    "guide_speech_covered": 0.9921
+   }
+  },
+  {
+   "sid": "s02",
+   "guide_len": 14.832,
+   "raw_len": 14.961,
+   "phrases": [
+    {
+     "src": [
+      0.17,
+      2.62
+     ],
+     "dst": [
+      0.15,
+      2.505
+     ],
+     "speech_stretch": [
+      0.88,
+      1.085
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      3.05,
+      5.14
+     ],
+     "dst": [
+      3.05,
+      5.129
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      5.62,
+      7.98
+     ],
+     "dst": [
+      5.7,
+      7.938
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      8.42,
+      11.22
+     ],
+     "dst": [
+      8.41,
+      11.139
+     ],
+     "speech_stretch": [
+      0.899,
+      1.045
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      11.58,
+      12.87
+     ],
+     "dst": [
+      11.53,
+      12.807
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      13.37,
+      14.67
+     ],
+     "dst": [
+      13.22,
+      14.591
+     ],
+     "speech_stretch": [
+      0.954,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    }
+   ],
+   "splits": [],
+   "speech_seconds": 12.29,
+   "speech_seconds_within_5pct": 4.1,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 90.0,
+    "offset_ms_max": 160.0,
+    "guide_speech_covered": 0.9941
+   }
+  },
+  {
+   "sid": "s03",
+   "guide_len": 28.92,
+   "raw_len": 29.617,
+   "phrases": [
+    {
+     "src": [
+      0.08,
+      3.76
+     ],
+     "dst": [
+      0.13,
+      3.958
+     ],
+     "speech_stretch": [
+      0.898,
+      1.098
+     ],
+     "quiet_stretch": [
+      1.348,
+      1.43,
+      0.3
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      4.23,
+      5.9
+     ],
+     "dst": [
+      4.53,
+      6.115
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      6.25,
+      7.22
+     ],
+     "dst": [
+      6.41,
+      7.49
+     ],
+     "speech_stretch": [
+      1.088,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      7.95,
+      9.91
+     ],
+     "dst": [
+      8.023,
+      10.173
+     ],
+     "speech_stretch": [
+      0.971,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.003
+    },
+    {
+     "src": [
+      10.39,
+      12.41
+     ],
+     "dst": [
+      10.57,
+      12.59
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      13.41,
+      16.72
+     ],
+     "dst": [
+      13.34,
+      16.566
+     ],
+     "speech_stretch": [
+      0.88,
+      1.048
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      17.29,
+      19.1
+     ],
+     "dst": [
+      17.188,
+      19.074
+     ],
+     "speech_stretch": [
+      0.947,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      19.92,
+      20.92
+     ],
+     "dst": [
+      19.59,
+      20.56
+     ],
+     "speech_stretch": [
+      0.892,
+      1.079
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      21.58,
+      26.06
+     ],
+     "dst": [
+      21.221,
+      25.594
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.5,
+      1.247,
+      0.95
+     ],
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.001
+    },
+    {
+     "src": [
+      26.45,
+      27.78
+     ],
+     "dst": [
+      25.928,
+      27.283
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      28.35,
+      29.31
+     ],
+     "dst": [
+      27.729,
+      28.684
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.001
+    }
+   ],
+   "splits": [
+    {
+     "guide_pause": [
+      1.72,
+      1.97
+     ],
+     "matching_point": 1.69,
+     "done": false,
+     "why_not": "no silence near the matching point (the new take speaks through it)"
+    }
+   ],
+   "speech_seconds": 21.95,
+   "speech_seconds_within_5pct": 9.05,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 100.0,
+    "offset_ms_max": 150.0,
+    "guide_speech_covered": 0.9996
+   }
+  },
+  {
+   "sid": "s04",
+   "guide_len": 25.372,
+   "raw_len": 25.44,
+   "phrases": [
+    {
+     "src": [
+      0.02,
+      0.98
+     ],
+     "dst": [
+      0.15,
+      1.195
+     ],
+     "speech_stretch": [
+      0.909,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      1.49,
+      3.67
+     ],
+     "dst": [
+      1.74,
+      3.867
+     ],
+     "speech_stretch": [
+      0.908,
+      1.114
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      4.15,
+      7.24
+     ],
+     "dst": [
+      4.4,
+      7.372
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      7.8,
+      8.92
+     ],
+     "dst": [
+      7.94,
+      9.068
+     ],
+     "speech_stretch": [
+      0.893,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      9.02,
+      14.08
+     ],
+     "dst": [
+      9.335,
+      14.054
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.5,
+      0.979,
+      1.3
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.005
+    },
+    {
+     "src": [
+      14.62,
+      17.62
+     ],
+     "dst": [
+      14.7,
+      17.689
+     ],
+     "speech_stretch": [
+      0.903,
+      1.081
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      18.09,
+      19.25
+     ],
+     "dst": [
+      18.42,
+      19.617
+     ],
+     "speech_stretch": [
+      0.884,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      20.18,
+      25.13
+     ],
+     "dst": [
+      20.2,
+      24.978
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.0
+    }
+   ],
+   "splits": [
+    {
+     "guide_pause": [
+      9.09,
+      9.34
+     ],
+     "matching_point": 8.97,
+     "done": true,
+     "candidates": [
+      {
+       "cut_at": 8.99,
+       "silence_ms": 60,
+       "stretch_left": 1.027,
+       "stretch_right": 0.939
+      }
+     ],
+     "cut_at": 8.99
+    }
+   ],
+   "speech_seconds": 20.22,
+   "speech_seconds_within_5pct": 8.8,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 103.2,
+    "offset_ms_max": 395.0,
+    "guide_speech_covered": 0.9984
+   }
+  },
+  {
+   "sid": "s05",
+   "guide_len": 33.121,
+   "raw_len": 33.705,
+   "phrases": [
+    {
+     "src": [
+      0.06,
+      0.87
+     ],
+     "dst": [
+      0.11,
+      0.912
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      1.34,
+      3.06
+     ],
+     "dst": [
+      1.52,
+      3.1
+     ],
+     "speech_stretch": [
+      0.88,
+      0.988
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      3.64,
+      16.27
+     ],
+     "dst": [
+      3.87,
+      16.07
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.956,
+      1.194,
+      0.8
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      16.62,
+      18.38
+     ],
+     "dst": [
+      16.584,
+      18.47
+     ],
+     "speech_stretch": [
+      0.919,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.004
+    },
+    {
+     "src": [
+      18.96,
+      20.58
+     ],
+     "dst": [
+      18.84,
+      20.339
+     ],
+     "speech_stretch": [
+      0.88,
+      1.006
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      20.97,
+      29.06
+     ],
+     "dst": [
+      20.903,
+      28.825
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.862,
+      1.208,
+      0.45
+     ],
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.003
+    },
+    {
+     "src": [
+      29.68,
+      33.33
+     ],
+     "dst": [
+      29.55,
+      32.879
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    }
+   ],
+   "splits": [
+    {
+     "guide_pause": [
+      13.7,
+      14.04
+     ],
+     "matching_point": 14.02,
+     "done": false,
+     "why_not": "no silence near the matching point (the new take speaks through it)"
+    }
+   ],
+   "speech_seconds": 29.03,
+   "speech_seconds_within_5pct": 10.6,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 70.0,
+    "offset_ms_max": 170.0,
+    "guide_speech_covered": 0.9989
+   }
+  },
+  {
+   "sid": "s06",
+   "guide_len": 33.283,
+   "raw_len": 33.619,
+   "phrases": [
+    {
+     "src": [
+      0.05,
+      2.01
+     ],
+     "dst": [
+      0.14,
+      2.029
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      2.38,
+      4.28
+     ],
+     "dst": [
+      2.43,
+      4.353
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      4.78,
+      6.61
+     ],
+     "dst": [
+      4.86,
+      6.758
+     ],
+     "speech_stretch": [
+      0.925,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      7.09,
+      8.75
+     ],
+     "dst": [
+      7.19,
+      8.83
+     ],
+     "speech_stretch": [
+      0.917,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      8.98,
+      12.19
+     ],
+     "dst": [
+      9.06,
+      12.183
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.914,
+      1.092,
+      0.4
+     ],
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      12.48,
+      13.6
+     ],
+     "dst": [
+      12.544,
+      13.69
+     ],
+     "speech_stretch": [
+      0.905,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      14.34,
+      17.56
+     ],
+     "dst": [
+      14.11,
+      17.233
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      18.03,
+      19.41
+     ],
+     "dst": [
+      17.68,
+      19.142
+     ],
+     "speech_stretch": [
+      0.943,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      19.94,
+      22.56
+     ],
+     "dst": [
+      19.7,
+      22.277
+     ],
+     "speech_stretch": [
+      0.88,
+      1.071
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      23.0,
+      27.25
+     ],
+     "dst": [
+      22.672,
+      26.963
+     ],
+     "speech_stretch": [
+      0.901,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.751,
+      1.274,
+      0.55
+     ],
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      27.77,
+      29.46
+     ],
+     "dst": [
+      27.36,
+      29.06
+     ],
+     "speech_stretch": [
+      0.919,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      29.81,
+      31.07
+     ],
+     "dst": [
+      29.47,
+      30.764
+     ],
+     "speech_stretch": [
+      0.946,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      31.34,
+      33.47
+     ],
+     "dst": [
+      31.049,
+      33.048
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.001
+    }
+   ],
+   "splits": [],
+   "speech_seconds": 27.28,
+   "speech_seconds_within_5pct": 12.47,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 70.0,
+    "offset_ms_max": 155.0,
+    "guide_speech_covered": 0.9992
+   }
+  },
+  {
+   "sid": "s07",
+   "guide_len": 30.669,
+   "raw_len": 30.606,
+   "phrases": [
+    {
+     "src": [
+      0.18,
+      2.64
+     ],
+     "dst": [
+      0.15,
+      2.656
+     ],
+     "speech_stretch": [
+      0.897,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      3.2,
+      5.08
+     ],
+     "dst": [
+      3.17,
+      5.112
+     ],
+     "speech_stretch": [
+      0.919,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      5.62,
+      9.91
+     ],
+     "dst": [
+      5.58,
+      9.949
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.951,
+      1.106,
+      0.45
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      10.06,
+      10.09
+     ],
+     "dst": [
+      9.999,
+      10.029
+     ],
+     "speech_stretch": [
+      1.0,
+      1.0
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      10.52,
+      15.16
+     ],
+     "dst": [
+      10.52,
+      14.967
+     ],
+     "speech_stretch": [
+      0.88,
+      1.042
+     ],
+     "quiet_stretch": [
+      1.012,
+      1.086,
+      0.35
+     ],
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      15.74,
+      18.47
+     ],
+     "dst": [
+      15.54,
+      18.31
+     ],
+     "speech_stretch": [
+      0.932,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      19.01,
+      19.91
+     ],
+     "dst": [
+      18.83,
+      19.744
+     ],
+     "speech_stretch": [
+      0.947,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      20.35,
+      22.07
+     ],
+     "dst": [
+      20.21,
+      21.863
+     ],
+     "speech_stretch": [
+      0.88,
+      1.037
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      22.49,
+      24.33
+     ],
+     "dst": [
+      22.41,
+      24.366
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      24.95,
+      25.69
+     ],
+     "dst": [
+      24.95,
+      25.738
+     ],
+     "speech_stretch": [
+      0.973,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      26.21,
+      28.43
+     ],
+     "dst": [
+      26.27,
+      28.569
+     ],
+     "speech_stretch": [
+      0.894,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      29.13,
+      30.1
+     ],
+     "dst": [
+      29.2,
+      30.191
+     ],
+     "speech_stretch": [
+      0.962,
+      1.087
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.0
+    }
+   ],
+   "splits": [
+    {
+     "guide_pause": [
+      23.4,
+      23.75
+     ],
+     "matching_point": 23.34,
+     "done": false,
+     "candidates": [
+      {
+       "cut_at": 23.36,
+       "silence_ms": 30,
+       "stretch_left": 1.193,
+       "stretch_right": 0.667
+      }
+     ],
+     "why_not": "no silence there divides the phrase consistently"
+    }
+   ],
+   "speech_seconds": 23.62,
+   "speech_seconds_within_5pct": 10.78,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 105.0,
+    "offset_ms_max": 245.0,
+    "guide_speech_covered": 0.9983
+   }
+  },
+  {
+   "sid": "s08",
+   "guide_len": 28.492,
+   "raw_len": 28.11,
+   "phrases": [
+    {
+     "src": [
+      0.02,
+      1.33
+     ],
+     "dst": [
+      0.18,
+      1.4
+     ],
+     "speech_stretch": [
+      0.88,
+      0.996
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      1.94,
+      3.92
+     ],
+     "dst": [
+      2.13,
+      4.071
+     ],
+     "speech_stretch": [
+      0.905,
+      1.04
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      4.49,
+      5.56
+     ],
+     "dst": [
+      4.6,
+      5.708
+     ],
+     "speech_stretch": [
+      0.954,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      6.1,
+      7.71
+     ],
+     "dst": [
+      6.39,
+      7.986
+     ],
+     "speech_stretch": [
+      0.924,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      8.16,
+      9.91
+     ],
+     "dst": [
+      8.47,
+      10.243
+     ],
+     "speech_stretch": [
+      0.948,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      10.46,
+      11.47
+     ],
+     "dst": [
+      10.9,
+      11.928
+     ],
+     "speech_stretch": [
+      0.901,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      12.07,
+      12.76
+     ],
+     "dst": [
+      12.344,
+      13.117
+     ],
+     "speech_stretch": [
+      1.12,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.004
+    },
+    {
+     "src": [
+      13.42,
+      14.45
+     ],
+     "dst": [
+      13.59,
+      14.664
+     ],
+     "speech_stretch": [
+      1.001,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      14.76,
+      17.56
+     ],
+     "dst": [
+      15.076,
+      17.768
+     ],
+     "speech_stretch": [
+      0.88,
+      1.028
+     ],
+     "quiet_stretch": [
+      0.905,
+      1.031,
+      0.4
+     ],
+     "pinned": [
+      false,
+      false
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      17.85,
+      19.0
+     ],
+     "dst": [
+      18.031,
+      19.169
+     ],
+     "speech_stretch": [
+      0.914,
+      1.104
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      false,
+      false
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      19.8,
+      21.94
+     ],
+     "dst": [
+      20.0,
+      22.185
+     ],
+     "speech_stretch": [
+      0.941,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      22.46,
+      22.81
+     ],
+     "dst": [
+      22.78,
+      23.111
+     ],
+     "speech_stretch": [
+      0.899,
+      0.982
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      23.26,
+      24.0
+     ],
+     "dst": [
+      23.5,
+      24.22
+     ],
+     "speech_stretch": [
+      0.948,
+      1.028
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      24.54,
+      25.04
+     ],
+     "dst": [
+      24.771,
+      25.316
+     ],
+     "speech_stretch": [
+      1.04,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.001
+    },
+    {
+     "src": [
+      25.39,
+      26.4
+     ],
+     "dst": [
+      25.67,
+      26.706
+     ],
+     "speech_stretch": [
+      0.932,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      26.94,
+      27.99
+     ],
+     "dst": [
+      27.25,
+      28.318
+     ],
+     "speech_stretch": [
+      0.965,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    }
+   ],
+   "splits": [],
+   "speech_seconds": 19.79,
+   "speech_seconds_within_5pct": 11.39,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 50.0,
+    "offset_ms_max": 130.0,
+    "guide_speech_covered": 0.9945
+   }
+  },
+  {
+   "sid": "s09",
+   "guide_len": 23.778,
+   "raw_len": 23.494,
+   "phrases": [
+    {
+     "src": [
+      0.17,
+      3.27
+     ],
+     "dst": [
+      0.17,
+      3.169
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      3.6,
+      4.56
+     ],
+     "dst": [
+      3.5,
+      4.553
+     ],
+     "speech_stretch": [
+      0.977,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      5.06,
+      6.88
+     ],
+     "dst": [
+      5.12,
+      6.82
+     ],
+     "speech_stretch": [
+      0.88,
+      0.999
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      7.23,
+      8.69
+     ],
+     "dst": [
+      7.26,
+      8.685
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      9.21,
+      10.4
+     ],
+     "dst": [
+      9.1,
+      10.274
+     ],
+     "speech_stretch": [
+      0.904,
+      1.063
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      10.93,
+      14.34
+     ],
+     "dst": [
+      11.1,
+      14.494
+     ],
+     "speech_stretch": [
+      0.911,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      15.03,
+      20.51
+     ],
+     "dst": [
+      15.04,
+      20.681
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      21.07,
+      22.12
+     ],
+     "dst": [
+      21.2,
+      22.376
+     ],
+     "speech_stretch": [
+      1.12,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      22.65,
+      23.36
+     ],
+     "dst": [
+      22.88,
+      23.638
+     ],
+     "speech_stretch": [
+      0.998,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    }
+   ],
+   "splits": [
+    {
+     "guide_pause": [
+      8.68,
+      9.1
+     ],
+     "matching_point": 9.11,
+     "done": true,
+     "candidates": [
+      {
+       "cut_at": 9.15,
+       "silence_ms": 90,
+       "stretch_left": 0.973,
+       "stretch_right": 0.998
+      }
+     ],
+     "cut_at": 9.15
+    }
+   ],
+   "speech_seconds": 19.18,
+   "speech_seconds_within_5pct": 7.46,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 90.0,
+    "offset_ms_max": 180.0,
+    "guide_speech_covered": 0.9989
+   }
+  },
+  {
+   "sid": "s10",
+   "guide_len": 39.085,
+   "raw_len": 39.048,
+   "phrases": [
+    {
+     "src": [
+      0.2,
+      2.44
+     ],
+     "dst": [
+      0.151,
+      2.473
+     ],
+     "speech_stretch": [
+      0.887,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.001
+    },
+    {
+     "src": [
+      3.07,
+      6.11
+     ],
+     "dst": [
+      3.08,
+      6.25
+     ],
+     "speech_stretch": [
+      0.928,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      6.76,
+      7.7
+     ],
+     "dst": [
+      6.8,
+      7.729
+     ],
+     "speech_stretch": [
+      0.925,
+      1.041
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      8.13,
+      9.23
+     ],
+     "dst": [
+      8.09,
+      9.246
+     ],
+     "speech_stretch": [
+      0.968,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      9.74,
+      10.88
+     ],
+     "dst": [
+      9.811,
+      11.039
+     ],
+     "speech_stretch": [
+      0.961,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.001
+    },
+    {
+     "src": [
+      11.36,
+      13.49
+     ],
+     "dst": [
+      11.46,
+      13.684
+     ],
+     "speech_stretch": [
+      0.927,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      14.03,
+      15.81
+     ],
+     "dst": [
+      14.21,
+      15.969
+     ],
+     "speech_stretch": [
+      0.91,
+      1.051
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      16.23,
+      18.07
+     ],
+     "dst": [
+      16.374,
+      18.178
+     ],
+     "speech_stretch": [
+      0.896,
+      1.117
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      18.5,
+      20.4
+     ],
+     "dst": [
+      18.67,
+      20.658
+     ],
+     "speech_stretch": [
+      0.885,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      21.0,
+      24.1
+     ],
+     "dst": [
+      21.16,
+      24.26
+     ],
+     "speech_stretch": [
+      0.938,
+      1.1
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      24.64,
+      26.28
+     ],
+     "dst": [
+      24.75,
+      26.533
+     ],
+     "speech_stretch": [
+      0.948,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      26.78,
+      28.1
+     ],
+     "dst": [
+      27.11,
+      28.432
+     ],
+     "speech_stretch": [
+      0.909,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      28.58,
+      29.79
+     ],
+     "dst": [
+      28.99,
+      30.145
+     ],
+     "speech_stretch": [
+      0.88,
+      1.106
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      29.98,
+      30.85
+     ],
+     "dst": [
+      30.195,
+      31.13
+     ],
+     "speech_stretch": [
+      1.03,
+      1.11
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      31.3,
+      38.67
+     ],
+     "dst": [
+      31.59,
+      38.826
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      1.187,
+      1.434,
+      0.35
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    }
+   ],
+   "splits": [
+    {
+     "guide_pause": [
+      11.04,
+      11.46
+     ],
+     "matching_point": 10.96,
+     "done": true,
+     "candidates": [
+      {
+       "cut_at": 11.0,
+       "silence_ms": 90,
+       "stretch_left": 1.079,
+       "stretch_right": 1.061
+      }
+     ],
+     "cut_at": 11.0
+    },
+    {
+     "guide_pause": [
+      18.18,
+      18.67
+     ],
+     "matching_point": 18.31,
+     "done": true,
+     "candidates": [
+      {
+       "cut_at": 18.18,
+       "silence_ms": 30,
+       "stretch_left": 0.983,
+       "stretch_right": 1.058
+      }
+     ],
+     "cut_at": 18.18
+    },
+    {
+     "guide_pause": [
+      24.26,
+      24.75
+     ],
+     "matching_point": 24.32,
+     "done": true,
+     "candidates": [
+      {
+       "cut_at": 24.28,
+       "silence_ms": 70,
+       "stretch_left": 1.0,
+       "stretch_right": 1.122
+      }
+     ],
+     "cut_at": 24.28
+    }
+   ],
+   "speech_seconds": 31.27,
+   "speech_seconds_within_5pct": 13.83,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 80.0,
+    "offset_ms_max": 150.0,
+    "guide_speech_covered": 0.9984
+   }
+  },
+  {
+   "sid": "s11",
+   "guide_len": 41.116,
+   "raw_len": 39.134,
+   "phrases": [
+    {
+     "src": [
+      0.21,
+      1.35
+     ],
+     "dst": [
+      0.13,
+      1.374
+     ],
+     "speech_stretch": [
+      1.023,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      1.82,
+      2.86
+     ],
+     "dst": [
+      2.04,
+      3.063
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      3.22,
+      4.13
+     ],
+     "dst": [
+      3.38,
+      4.301
+     ],
+     "speech_stretch": [
+      0.902,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      4.63,
+      5.91
+     ],
+     "dst": [
+      4.72,
+      5.965
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      6.28,
+      7.36
+     ],
+     "dst": [
+      6.54,
+      7.647
+     ],
+     "speech_stretch": [
+      0.969,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      7.73,
+      9.19
+     ],
+     "dst": [
+      8.0,
+      9.591
+     ],
+     "speech_stretch": [
+      0.97,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      9.67,
+      11.74
+     ],
+     "dst": [
+      10.23,
+      12.45
+     ],
+     "speech_stretch": [
+      0.918,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      12.24,
+      13.0
+     ],
+     "dst": [
+      13.11,
+      13.927
+     ],
+     "speech_stretch": [
+      0.885,
+      1.02
+     ],
+     "quiet_stretch": [
+      1.23,
+      1.381,
+      0.25
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      13.42,
+      13.95
+     ],
+     "dst": [
+      14.42,
+      15.013
+     ],
+     "speech_stretch": [
+      1.12,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.01
+    },
+    {
+     "src": [
+      14.37,
+      19.43
+     ],
+     "dst": [
+      15.57,
+      20.666
+     ],
+     "speech_stretch": [
+      0.889,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      19.81,
+      20.64
+     ],
+     "dst": [
+      21.1,
+      21.851
+     ],
+     "speech_stretch": [
+      0.88,
+      0.943
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      21.0,
+      24.46
+     ],
+     "dst": [
+      22.189,
+      25.713
+     ],
+     "speech_stretch": [
+      0.917,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.826,
+      1.017,
+      0.45
+     ],
+     "pinned": [
+      false,
+      false
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      24.82,
+      26.65
+     ],
+     "dst": [
+      26.35,
+      28.161
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      27.05,
+      28.25
+     ],
+     "dst": [
+      28.51,
+      29.756
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      28.61,
+      31.27
+     ],
+     "dst": [
+      30.41,
+      33.166
+     ],
+     "speech_stretch": [
+      0.892,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      31.73,
+      33.27
+     ],
+     "dst": [
+      33.66,
+      35.385
+     ],
+     "speech_stretch": [
+      1.119,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      33.74,
+      36.21
+     ],
+     "dst": [
+      36.284,
+      38.361
+     ],
+     "speech_stretch": [
+      0.88,
+      0.88
+     ],
+     "quiet_stretch": [
+      0.5,
+      0.5,
+      0.25
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.016
+    },
+    {
+     "src": [
+      36.48,
+      37.03
+     ],
+     "dst": [
+      38.52,
+      39.048
+     ],
+     "speech_stretch": [
+      0.885,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      37.54,
+      38.98
+     ],
+     "dst": [
+      39.54,
+      40.968
+     ],
+     "speech_stretch": [
+      0.904,
+      1.06
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    }
+   ],
+   "splits": [],
+   "speech_seconds": 30.35,
+   "speech_seconds_within_5pct": 11.94,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 100.0,
+    "offset_ms_max": 190.0,
+    "guide_speech_covered": 0.9904
+   }
+  },
+  {
+   "sid": "s12",
+   "guide_len": 35.733,
+   "raw_len": 35.217,
+   "phrases": [
+    {
+     "src": [
+      0.16,
+      0.58
+     ],
+     "dst": [
+      0.13,
+      0.518
+     ],
+     "speech_stretch": [
+      0.903,
+      0.964
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      0.96,
+      2.31
+     ],
+     "dst": [
+      1.0,
+      2.276
+     ],
+     "speech_stretch": [
+      0.885,
+      0.989
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      3.1,
+      3.61
+     ],
+     "dst": [
+      3.18,
+      3.695
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      4.18,
+      5.86
+     ],
+     "dst": [
+      4.12,
+      5.939
+     ],
+     "speech_stretch": [
+      1.0,
+      1.12
+     ],
+     "quiet_stretch": [
+      1.026,
+      1.443,
+      0.35
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      6.3,
+      7.55
+     ],
+     "dst": [
+      6.61,
+      7.838
+     ],
+     "speech_stretch": [
+      0.885,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      7.86,
+      11.33
+     ],
+     "dst": [
+      8.12,
+      11.577
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.893,
+      0.96,
+      0.4
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      12.19,
+      17.07
+     ],
+     "dst": [
+      12.25,
+      17.018
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.91,
+      0.975,
+      0.4
+     ],
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      17.66,
+      19.63
+     ],
+     "dst": [
+      17.52,
+      19.653
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.939,
+      1.496,
+      0.51
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      19.96,
+      21.25
+     ],
+     "dst": [
+      19.91,
+      21.283
+     ],
+     "speech_stretch": [
+      0.988,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      21.85,
+      22.89
+     ],
+     "dst": [
+      21.91,
+      22.941
+     ],
+     "speech_stretch": [
+      0.88,
+      1.097
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      23.13,
+      23.92
+     ],
+     "dst": [
+      23.16,
+      23.979
+     ],
+     "speech_stretch": [
+      0.97,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      24.21,
+      26.12
+     ],
+     "dst": [
+      24.26,
+      26.22
+     ],
+     "speech_stretch": [
+      0.962,
+      1.075
+     ],
+     "quiet_stretch": [
+      1.042,
+      1.122,
+      0.3
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      26.37,
+      27.2
+     ],
+     "dst": [
+      26.52,
+      27.328
+     ],
+     "speech_stretch": [
+      0.899,
+      1.042
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      27.46,
+      28.17
+     ],
+     "dst": [
+      27.67,
+      28.4
+     ],
+     "speech_stretch": [
+      0.971,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      28.8,
+      30.77
+     ],
+     "dst": [
+      29.143,
+      31.171
+     ],
+     "speech_stretch": [
+      0.895,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      31.36,
+      34.95
+     ],
+     "dst": [
+      31.75,
+      35.494
+     ],
+     "speech_stretch": [
+      0.91,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    }
+   ],
+   "splits": [
+    {
+     "guide_pause": [
+      18.07,
+      18.68
+     ],
+     "matching_point": 18.32,
+     "done": false,
+     "why_not": "no silence near the matching point (the new take speaks through it)"
+    },
+    {
+     "guide_pause": [
+      22.94,
+      23.16
+     ],
+     "matching_point": 23.04,
+     "done": true,
+     "candidates": [
+      {
+       "cut_at": 23.06,
+       "silence_ms": 50,
+       "stretch_left": 0.99,
+       "stretch_right": 1.038
+      }
+     ],
+     "cut_at": 23.06
+    }
+   ],
+   "speech_seconds": 25.71,
+   "speech_seconds_within_5pct": 12.08,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 75.0,
+    "offset_ms_max": 270.0,
+    "guide_speech_covered": 0.9988
+   }
+  },
+  {
+   "sid": "s13",
+   "guide_len": 35.153,
+   "raw_len": 36.551,
+   "phrases": [
+    {
+     "src": [
+      0.2,
+      0.8
+     ],
+     "dst": [
+      0.18,
+      0.768
+     ],
+     "speech_stretch": [
+      0.926,
+      1.093
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      1.3,
+      2.38
+     ],
+     "dst": [
+      1.24,
+      2.216
+     ],
+     "speech_stretch": [
+      0.88,
+      0.93
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      2.68,
+      4.11
+     ],
+     "dst": [
+      2.287,
+      3.708
+     ],
+     "speech_stretch": [
+      0.895,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      4.73,
+      6.14
+     ],
+     "dst": [
+      4.19,
+      5.588
+     ],
+     "speech_stretch": [
+      0.93,
+      1.09
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      6.44,
+      7.48
+     ],
+     "dst": [
+      5.95,
+      6.982
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      7.98,
+      8.59
+     ],
+     "dst": [
+      7.65,
+      8.248
+     ],
+     "speech_stretch": [
+      0.956,
+      1.034
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      9.09,
+      12.74
+     ],
+     "dst": [
+      8.76,
+      12.352
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.945,
+      1.022,
+      0.4
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      13.53,
+      17.2
+     ],
+     "dst": [
+      12.93,
+      16.458
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      17.7,
+      19.52
+     ],
+     "dst": [
+      16.92,
+      18.671
+     ],
+     "speech_stretch": [
+      0.88,
+      1.064
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      19.79,
+      21.61
+     ],
+     "dst": [
+      18.962,
+      20.84
+     ],
+     "speech_stretch": [
+      0.954,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      22.18,
+      22.86
+     ],
+     "dst": [
+      21.46,
+      22.119
+     ],
+     "speech_stretch": [
+      0.918,
+      1.099
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      23.39,
+      24.45
+     ],
+     "dst": [
+      22.47,
+      23.51
+     ],
+     "speech_stretch": [
+      0.882,
+      1.106
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      24.83,
+      25.43
+     ],
+     "dst": [
+      23.845,
+      24.517
+     ],
+     "speech_stretch": [
+      1.12,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.005
+    },
+    {
+     "src": [
+      25.86,
+      26.79
+     ],
+     "dst": [
+      24.83,
+      25.708
+     ],
+     "speech_stretch": [
+      0.88,
+      1.107
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      27.05,
+      27.89
+     ],
+     "dst": [
+      25.96,
+      26.777
+     ],
+     "speech_stretch": [
+      0.887,
+      1.065
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      28.56,
+      33.23
+     ],
+     "dst": [
+      27.4,
+      31.87
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.832,
+      1.069,
+      0.65
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      33.86,
+      35.02
+     ],
+     "dst": [
+      32.422,
+      33.721
+     ],
+     "speech_stretch": [
+      1.12,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.002
+    },
+    {
+     "src": [
+      35.55,
+      36.21
+     ],
+     "dst": [
+      34.155,
+      34.894
+     ],
+     "speech_stretch": [
+      1.12,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.005
+    }
+   ],
+   "splits": [
+    {
+     "guide_pause": [
+      8.25,
+      8.76
+     ],
+     "matching_point": 9.05,
+     "done": true,
+     "candidates": [
+      {
+       "cut_at": 9.06,
+       "silence_ms": 30,
+       "stretch_left": 0.984,
+       "stretch_right": 0.986
+      }
+     ],
+     "cut_at": 9.06
+    },
+    {
+     "guide_pause": [
+      16.46,
+      16.92
+     ],
+     "matching_point": 17.42,
+     "done": true,
+     "candidates": [
+      {
+       "cut_at": 17.29,
+       "silence_ms": 60,
+       "stretch_left": 0.962,
+       "stretch_right": 0.945
+      }
+     ],
+     "cut_at": 17.29
+    }
+   ],
+   "speech_seconds": 26.68,
+   "speech_seconds_within_5pct": 11.17,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 55.0,
+    "offset_ms_max": 170.0,
+    "guide_speech_covered": 0.9984
+   }
+  },
+  {
+   "sid": "s14",
+   "guide_len": 43.978,
+   "raw_len": 43.41,
+   "phrases": [
+    {
+     "src": [
+      0.22,
+      0.87
+     ],
+     "dst": [
+      0.161,
+      0.859
+     ],
+     "speech_stretch": [
+      1.021,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.001
+    },
+    {
+     "src": [
+      1.27,
+      2.6
+     ],
+     "dst": [
+      1.43,
+      2.789
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      3.03,
+      4.78
+     ],
+     "dst": [
+      3.22,
+      5.004
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      5.32,
+      7.1
+     ],
+     "dst": [
+      5.64,
+      7.435
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      7.95,
+      10.34
+     ],
+     "dst": [
+      8.3,
+      10.652
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      10.84,
+      11.64
+     ],
+     "dst": [
+      11.14,
+      11.94
+     ],
+     "speech_stretch": [
+      0.958,
+      1.076
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      11.95,
+      14.16
+     ],
+     "dst": [
+      12.345,
+      14.647
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.821,
+      1.11,
+      0.4
+     ],
+     "pinned": [
+      false,
+      true
+     ],
+     "start_slip": null
+    },
+    {
+     "src": [
+      14.81,
+      18.42
+     ],
+     "dst": [
+      15.28,
+      18.722
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      18.89,
+      21.34
+     ],
+     "dst": [
+      19.34,
+      21.686
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      21.85,
+      22.48
+     ],
+     "dst": [
+      22.21,
+      22.828
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      22.84,
+      31.5
+     ],
+     "dst": [
+      23.71,
+      31.781
+     ],
+     "speech_stretch": [
+      0.88,
+      1.115
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      false
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      32.13,
+      33.72
+     ],
+     "dst": [
+      32.67,
+      34.271
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": [
+      0.856,
+      1.165,
+      0.25
+     ],
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      34.28,
+      35.51
+     ],
+     "dst": [
+      34.9,
+      36.099
+     ],
+     "speech_stretch": [
+      0.884,
+      1.089
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      35.89,
+      36.84
+     ],
+     "dst": [
+      36.49,
+      37.502
+     ],
+     "speech_stretch": [
+      1.004,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": -0.0
+    },
+    {
+     "src": [
+      37.26,
+      39.74
+     ],
+     "dst": [
+      38.05,
+      40.414
+     ],
+     "speech_stretch": [
+      0.88,
+      1.0
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    },
+    {
+     "src": [
+      40.34,
+      43.01
+     ],
+     "dst": [
+      41.09,
+      43.824
+     ],
+     "speech_stretch": [
+      0.88,
+      1.12
+     ],
+     "quiet_stretch": null,
+     "pinned": [
+      true,
+      true
+     ],
+     "start_slip": 0.0
+    }
+   ],
+   "splits": [
+    {
+     "guide_pause": [
+      2.82,
+      3.22
+     ],
+     "matching_point": 2.92,
+     "done": true,
+     "candidates": [
+      {
+       "cut_at": 2.94,
+       "silence_ms": 40,
+       "stretch_left": 1.045,
+       "stretch_right": 1.044
+      }
+     ],
+     "cut_at": 2.94
+    },
+    {
+     "guide_pause": [
+      5.03,
+      5.64
+     ],
+     "matching_point": 4.97,
+     "done": true,
+     "candidates": [
+      {
+       "cut_at": 4.98,
+       "silence_ms": 80,
+       "stretch_left": 1.034,
+       "stretch_right": 1.028
+      }
+     ],
+     "cut_at": 4.98
+    }
+   ],
+   "speech_seconds": 34.53,
+   "speech_seconds_within_5pct": 12.67,
+   "check": {
+    "offset_ms_median": 10.0,
+    "offset_ms_p95": 90.0,
+    "offset_ms_max": 170.0,
+    "guide_speech_covered": 0.9991
+   }
+  }
+ ]
+}

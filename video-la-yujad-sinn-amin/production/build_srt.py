@@ -158,7 +158,9 @@ def main():
     cues = []
     for seg in script['segments']:
         sid = seg['id']
-        x = decode(f'{PROJ}/audio/vo/{sid}.mp3')
+        # pause map of the guide take: the heard narration is conformed to it (voice/align_vo.py pins phrase
+        # starts to the guide's), and its own louder breaths would otherwise pull cue starts early
+        x = decode(f'{PROJ}/audio/vo_guide/{sid}.mp3')
         sp = speech_map(x)
         cs = chunks(seg['text'])
         for c, (a, b) in zip(cs, place(cs, sp)):

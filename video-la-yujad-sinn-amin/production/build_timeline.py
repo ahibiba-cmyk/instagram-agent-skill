@@ -12,8 +12,10 @@ t = 0.5             # first line starts half a second in (hook lands inside 5 s)
 segs = []
 for s in script['segments']:
     sid = s['id']
+    # the timeline is fixed by the guide take (the first recording); later takes are conformed to it
+    # (production/voice/align_vo.py), so the picture, music, effects and subtitles never move
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0',
-                                f'{PROJ}/audio/vo/{sid}.mp3'], capture_output=True, text=True).stdout)
+                                f'{PROJ}/audio/vo_guide/{sid}.mp3'], capture_output=True, text=True).stdout)
     stt = json.load(open(f'{PROJ}/audio/stt/{sid}.json'))['result']['words']
     words = [{'w': w['text'], 't0': round(t + w['start'], 3), 't1': round(t + w['end'], 3)}
              for w in stt if w['type'] == 'word']

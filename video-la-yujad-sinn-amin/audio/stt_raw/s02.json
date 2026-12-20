@@ -1,0 +1,460 @@
+{
+ "task_id": "31a5ab21-4d95-4278-85e3-b3e7319d7eb1",
+ "status": "completed",
+ "progress": 100,
+ "filename": "s02.mp3",
+ "audio_duration_secs": 14.994,
+ "credits_deducted": 5,
+ "result": {
+  "text": "يسأل كثير من الآباء والأمهات، في أي سن أبدأ القلق على ابني؟ وفي أي سن أبدأ الانتباه لابنتي؟ والإجابة التي سنصل إليها في هذا الفيديو، ليست كما تتوقع، فابق معي حتى النهاية.",
+  "words": [
+   {
+    "end": 0.48,
+    "text": "يسأل",
+    "type": "word",
+    "start": 0.16,
+    "logprob": 0
+   },
+   {
+    "end": 0.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.48,
+    "logprob": 0
+   },
+   {
+    "end": 0.96,
+    "text": "كثير",
+    "type": "word",
+    "start": 0.56,
+    "logprob": 0
+   },
+   {
+    "end": 0.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.96,
+    "logprob": 0
+   },
+   {
+    "end": 1.12,
+    "text": "من",
+    "type": "word",
+    "start": 0.96,
+    "logprob": 0
+   },
+   {
+    "end": 1.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.12,
+    "logprob": 0
+   },
+   {
+    "end": 1.76,
+    "text": "الآباء",
+    "type": "word",
+    "start": 1.12,
+    "logprob": 0
+   },
+   {
+    "end": 1.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.76,
+    "logprob": 0
+   },
+   {
+    "end": 2.96,
+    "text": "والأمهات",
+    "type": "word",
+    "start": 1.76,
+    "logprob": 0
+   },
+   {
+    "end": 2.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.96,
+    "logprob": 0
+   },
+   {
+    "end": 3.44,
+    "text": "في",
+    "type": "word",
+    "start": 2.96,
+    "logprob": 0
+   },
+   {
+    "end": 3.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.44,
+    "logprob": 0
+   },
+   {
+    "end": 3.44,
+    "text": "أي",
+    "type": "word",
+    "start": 3.44,
+    "logprob": 0
+   },
+   {
+    "end": 3.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.44,
+    "logprob": 0
+   },
+   {
+    "end": 3.92,
+    "text": "سن",
+    "type": "word",
+    "start": 3.44,
+    "logprob": 0
+   },
+   {
+    "end": 3.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.92,
+    "logprob": 0
+   },
+   {
+    "end": 4.24,
+    "text": "أبدأ",
+    "type": "word",
+    "start": 3.92,
+    "logprob": 0
+   },
+   {
+    "end": 4.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.24,
+    "logprob": 0
+   },
+   {
+    "end": 4.64,
+    "text": "القلق",
+    "type": "word",
+    "start": 4.4,
+    "logprob": 0
+   },
+   {
+    "end": 4.64,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.64,
+    "logprob": 0
+   },
+   {
+    "end": 4.96,
+    "text": "على",
+    "type": "word",
+    "start": 4.64,
+    "logprob": 0
+   },
+   {
+    "end": 4.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.96,
+    "logprob": 0
+   },
+   {
+    "end": 5.28,
+    "text": "ابني",
+    "type": "word",
+    "start": 4.96,
+    "logprob": 0
+   },
+   {
+    "end": 5.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.28,
+    "logprob": 0
+   },
+   {
+    "end": 5.84,
+    "text": "وفي",
+    "type": "word",
+    "start": 5.6,
+    "logprob": 0
+   },
+   {
+    "end": 5.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.84,
+    "logprob": 0
+   },
+   {
+    "end": 6.08,
+    "text": "أي",
+    "type": "word",
+    "start": 5.84,
+    "logprob": 0
+   },
+   {
+    "end": 6.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.08,
+    "logprob": 0
+   },
+   {
+    "end": 6.64,
+    "text": "سن",
+    "type": "word",
+    "start": 6.08,
+    "logprob": 0
+   },
+   {
+    "end": 6.64,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.64,
+    "logprob": 0
+   },
+   {
+    "end": 6.96,
+    "text": "أبدأ",
+    "type": "word",
+    "start": 6.64,
+    "logprob": 0
+   },
+   {
+    "end": 7.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.96,
+    "logprob": 0
+   },
+   {
+    "end": 7.2,
+    "text": "الانتباه",
+    "type": "word",
+    "start": 7.2,
+    "logprob": 0
+   },
+   {
+    "end": 7.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.2,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": "لابنتي",
+    "type": "word",
+    "start": 7.2,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 7.36,
+    "text": "والإجابة",
+    "type": "word",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 7.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.36,
+    "logprob": 0
+   },
+   {
+    "end": 8.4,
+    "text": "التي",
+    "type": "word",
+    "start": 7.36,
+    "logprob": 0
+   },
+   {
+    "end": 8.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.4,
+    "logprob": 0
+   },
+   {
+    "end": 9.76,
+    "text": "سنصل",
+    "type": "word",
+    "start": 8.4,
+    "logprob": 0
+   },
+   {
+    "end": 9.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.76,
+    "logprob": 0
+   },
+   {
+    "end": 10.24,
+    "text": "إليها",
+    "type": "word",
+    "start": 9.76,
+    "logprob": 0
+   },
+   {
+    "end": 10.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.24,
+    "logprob": 0
+   },
+   {
+    "end": 10.4,
+    "text": "في",
+    "type": "word",
+    "start": 10.24,
+    "logprob": 0
+   },
+   {
+    "end": 10.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.4,
+    "logprob": 0
+   },
+   {
+    "end": 10.72,
+    "text": "هذا",
+    "type": "word",
+    "start": 10.4,
+    "logprob": 0
+   },
+   {
+    "end": 10.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.72,
+    "logprob": 0
+   },
+   {
+    "end": 11.6,
+    "text": "الفيديو",
+    "type": "word",
+    "start": 10.72,
+    "logprob": 0
+   },
+   {
+    "end": 11.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.6,
+    "logprob": 0
+   },
+   {
+    "end": 12,
+    "text": "ليست",
+    "type": "word",
+    "start": 11.6,
+    "logprob": 0
+   },
+   {
+    "end": 12.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 12,
+    "logprob": 0
+   },
+   {
+    "end": 12.32,
+    "text": "كما",
+    "type": "word",
+    "start": 12.08,
+    "logprob": 0
+   },
+   {
+    "end": 12.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.32,
+    "logprob": 0
+   },
+   {
+    "end": 12.96,
+    "text": "تتوقع",
+    "type": "word",
+    "start": 12.32,
+    "logprob": 0
+   },
+   {
+    "end": 13.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.96,
+    "logprob": 0
+   },
+   {
+    "end": 13.44,
+    "text": "فابق",
+    "type": "word",
+    "start": 13.28,
+    "logprob": 0
+   },
+   {
+    "end": 13.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.44,
+    "logprob": 0
+   },
+   {
+    "end": 14,
+    "text": "معي",
+    "type": "word",
+    "start": 13.76,
+    "logprob": 0
+   },
+   {
+    "end": 14,
+    "text": " ",
+    "type": "spacing",
+    "start": 14,
+    "logprob": 0
+   },
+   {
+    "end": 14.88,
+    "text": "حتى",
+    "type": "word",
+    "start": 14,
+    "logprob": 0
+   },
+   {
+    "end": 14.88,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.88,
+    "logprob": 0
+   },
+   {
+    "end": 14.88,
+    "text": "النهاية",
+    "type": "word",
+    "start": 14.88,
+    "logprob": 0
+   }
+  ],
+  "language_code": "ara",
+  "transcription_id": "qZ98orazP8tLg80nTgqE",
+  "audio_duration_secs": 14.9608125,
+  "language_probability": 1
+ },
+ "created_at": "2026-12-20T13:00:24.698749Z",
+ "updated_at": "2026-12-20T13:00:33.883745Z"
+}

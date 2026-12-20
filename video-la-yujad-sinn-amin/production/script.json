@@ -1,6 +1,7 @@
 {
   "title": "لا يوجد سِنٌّ آمن — متى تبدأ القلق على أولادك فعلًا؟",
-  "voice": {"provider": "vibi/elevenlabs", "voice_id": "UR972wNGq3zluze0LoIp", "voice_name": "Haytham - Dramatic, Warm and Friendly (Egyptian)", "model_id": "eleven_v3", "language_code": "ar"},
+  "voice": {"provider": "vibi/elevenlabs", "voice_id": "oOge1k8044i7H9hCreX6", "voice_name": "Mahmoud Soliman - Egyptian Story", "model_id": "eleven_v3", "language_code": "ar", "speed": 0.9, "stability": 0.5,
+            "timing_guide": {"voice_id": "UR972wNGq3zluze0LoIp", "voice_name": "Haytham - Dramatic, Warm and Friendly (Egyptian)", "speed": 0.95, "stability": 0.5, "files": "audio/vo_guide/", "note": "first take: the timeline, picture, music, effects and subtitles are built on it; the narration heard is conformed to it by production/voice/align_vo.py"}},
   "segments": [
     {"id": "s01", "name": "Hook — رسالة الثانية فجرًا",
      "text": "الساعةُ الثانيةُ فجرًا. هاتفُ آدمَ يضيءُ في الظلامِ برسالةٍ قصيرة: «جرِّبْ… لن يحدثَ شيء». آدمُ عمرُه أربعةَ عشرَ عامًا فقط، ووالداه نائمانِ في الغرفةِ المجاورة… مطمئنَّينِ تمامًا."},

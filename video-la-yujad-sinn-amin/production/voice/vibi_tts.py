@@ -1,6 +1,6 @@
-"""Narration: one Vibi text-to-speech job per script segment (voice and model from script.json).
-Usage: python3 vibi_tts.py s01,s02,...   (env SPEED, default 0.95; stability 0.5)
-Writes audio/vo/<id>.mp3."""
+"""Narration: one Vibi text-to-speech job per script segment (voice, model, speed and stability from script.json).
+Usage: python3 vibi_tts.py s01,s02,...   (env SPEED overrides the speed)
+Writes the raw takes to audio/vo_raw/<id>.mp3; voice/align_vo.py then conforms them to the timeline (audio/vo/)."""
 import json, subprocess, sys, time, os
 PROJ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 # The key comes from VIBI_API_KEY; in the production environment a proxy injected it, so the default is a placeholder.
@@ -27,16 +27,17 @@ if __name__ == '__main__':
     segs = [s for s in cfg['segments'] if s['id'] in ids]
     tasks = {}
     for s in segs:
-        r = submit(s, v['voice_id'], v['model_id'], float(os.environ.get('SPEED', '0.95')), 0.5)
+        r = submit(s, v['voice_id'], v['model_id'], float(os.environ.get('SPEED', v.get('speed', 0.9))),
+                   v.get('stability', 0.5))
         print(s['id'], 'submit', r, flush=True)
         tasks[s['id']] = r.get('id')
-    os.makedirs(f'{PROJ}/audio/vo', exist_ok=True)
+    os.makedirs(f'{PROJ}/audio/vo_raw', exist_ok=True)
     for sid, tid in tasks.items():
         if not tid: continue
         d = poll(tid)
         print(sid, d.get('status'), d.get('error'), d.get('credits_deducted'), flush=True)
         if d.get('status') == 'completed':
             url = d['result']['audio_url']
-            subprocess.run(['curl', '-s', '-m', '120', '-L', url, '-H', H, '-o', f'{PROJ}/audio/vo/{sid}.mp3'])
-            dur = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'{PROJ}/audio/vo/{sid}.mp3'], capture_output=True, text=True).stdout.strip()
+            subprocess.run(['curl', '-s', '-m', '120', '-L', url, '-H', H, '-o', f'{PROJ}/audio/vo_raw/{sid}.mp3'])
+            dur = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'{PROJ}/audio/vo_raw/{sid}.mp3'], capture_output=True, text=True).stdout.strip()
             print(sid, 'saved', dur, url, flush=True)
