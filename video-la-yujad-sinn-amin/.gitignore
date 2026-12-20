@@ -1,0 +1,6 @@
+# Intermediate render output (rebuild with production/render_all.sh and assemble.sh)
+production/out/
+# Large WAV masters and stems (rebuild with production/audio_build/build_audio.py)
+audio/mix/*.wav
+__pycache__/
+*.pyc
