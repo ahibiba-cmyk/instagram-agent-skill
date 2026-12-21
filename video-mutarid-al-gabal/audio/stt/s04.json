@@ -1,0 +1,1552 @@
+{
+ "task_id": "c1a2fbf8-a220-4004-a1c2-764d1b368b56",
+ "status": "completed",
+ "progress": 100,
+ "filename": "s04.mp3",
+ "audio_duration_secs": 55.248,
+ "credits_deducted": 17,
+ "result": {
+  "text": "بعد التحريات، اكتشف الضابط إن الراجل اللي هرب ده، يبقى خال الطفل. أما أبوه، فكان واحد من أخطر مطاردي الجبل. راجل دخل في سلسلة من جرايم التار، وهرب للجبل من سنين، وساب أسرته تواجه الحياة لوحدها. أم الطفل، لما عرفت باللي حصل، خافت، وهربت هي كمان. والولد الصغير لقى نفسه لوحده، وسط رجال الشرطة. مش فاهم هو عامل ايه. الضابط بص للطفل، وفكر. هو إيه ذنب طفل عنده سبع سنين، في كل اللي بيعمله أبوه وخاله. وبعد استئذان النيابة، قرر يسلم الطفل لأخته الكبيرة، بإجراءات منفصلة عن قضية السلاح وضرب النار. البنت أخدت أخوها ومشيت، وهي بتشكر الضابط. بالنسبة له، الموضوع انتهى. لكن بالنسبة لشخص تاني، الموضوع كان لسه بيبدأ.",
+  "words": [
+   {
+    "end": 0.4,
+    "text": "بعد",
+    "type": "word",
+    "start": 0.16,
+    "logprob": 0
+   },
+   {
+    "end": 0.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.4,
+    "logprob": 0
+   },
+   {
+    "end": 1.6,
+    "text": "التحريات",
+    "type": "word",
+    "start": 0.48,
+    "logprob": 0
+   },
+   {
+    "end": 1.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.6,
+    "logprob": 0
+   },
+   {
+    "end": 1.92,
+    "text": "اكتشف",
+    "type": "word",
+    "start": 1.68,
+    "logprob": 0
+   },
+   {
+    "end": 1.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.92,
+    "logprob": 0
+   },
+   {
+    "end": 2.56,
+    "text": "الضابط",
+    "type": "word",
+    "start": 1.92,
+    "logprob": 0
+   },
+   {
+    "end": 2.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.56,
+    "logprob": 0
+   },
+   {
+    "end": 2.64,
+    "text": "إن",
+    "type": "word",
+    "start": 2.56,
+    "logprob": 0
+   },
+   {
+    "end": 2.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.64,
+    "logprob": 0
+   },
+   {
+    "end": 3.2,
+    "text": "الراجل",
+    "type": "word",
+    "start": 2.8,
+    "logprob": 0
+   },
+   {
+    "end": 3.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.2,
+    "logprob": 0
+   },
+   {
+    "end": 3.36,
+    "text": "اللي",
+    "type": "word",
+    "start": 3.2,
+    "logprob": 0
+   },
+   {
+    "end": 3.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.36,
+    "logprob": 0
+   },
+   {
+    "end": 3.6,
+    "text": "هرب",
+    "type": "word",
+    "start": 3.36,
+    "logprob": 0
+   },
+   {
+    "end": 3.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.6,
+    "logprob": 0
+   },
+   {
+    "end": 3.84,
+    "text": "ده",
+    "type": "word",
+    "start": 3.6,
+    "logprob": 0
+   },
+   {
+    "end": 4.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.84,
+    "logprob": 0
+   },
+   {
+    "end": 4.64,
+    "text": "يبقى",
+    "type": "word",
+    "start": 4.32,
+    "logprob": 0
+   },
+   {
+    "end": 4.64,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.64,
+    "logprob": 0
+   },
+   {
+    "end": 4.8,
+    "text": "خال",
+    "type": "word",
+    "start": 4.64,
+    "logprob": 0
+   },
+   {
+    "end": 4.88,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.8,
+    "logprob": 0
+   },
+   {
+    "end": 5.92,
+    "text": "الطفل",
+    "type": "word",
+    "start": 4.88,
+    "logprob": 0
+   },
+   {
+    "end": 5.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.92,
+    "logprob": 0
+   },
+   {
+    "end": 6.16,
+    "text": "أما",
+    "type": "word",
+    "start": 5.92,
+    "logprob": 0
+   },
+   {
+    "end": 6.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.16,
+    "logprob": 0
+   },
+   {
+    "end": 6.56,
+    "text": "أبوه",
+    "type": "word",
+    "start": 6.16,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.56,
+    "logprob": 0
+   },
+   {
+    "end": 7.52,
+    "text": "فكان",
+    "type": "word",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 7.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.52,
+    "logprob": 0
+   },
+   {
+    "end": 7.84,
+    "text": "واحد",
+    "type": "word",
+    "start": 7.52,
+    "logprob": 0
+   },
+   {
+    "end": 7.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.84,
+    "logprob": 0
+   },
+   {
+    "end": 8,
+    "text": "من",
+    "type": "word",
+    "start": 7.84,
+    "logprob": 0
+   },
+   {
+    "end": 8.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 8,
+    "logprob": 0
+   },
+   {
+    "end": 8.48,
+    "text": "أخطر",
+    "type": "word",
+    "start": 8.08,
+    "logprob": 0
+   },
+   {
+    "end": 8.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.48,
+    "logprob": 0
+   },
+   {
+    "end": 9.04,
+    "text": "مطاردي",
+    "type": "word",
+    "start": 8.48,
+    "logprob": 0
+   },
+   {
+    "end": 9.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.04,
+    "logprob": 0
+   },
+   {
+    "end": 9.2,
+    "text": "الجبل",
+    "type": "word",
+    "start": 9.04,
+    "logprob": 0
+   },
+   {
+    "end": 9.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.2,
+    "logprob": 0
+   },
+   {
+    "end": 9.36,
+    "text": "راجل",
+    "type": "word",
+    "start": 9.2,
+    "logprob": 0
+   },
+   {
+    "end": 10.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.36,
+    "logprob": 0
+   },
+   {
+    "end": 10.72,
+    "text": "دخل",
+    "type": "word",
+    "start": 10.48,
+    "logprob": 0
+   },
+   {
+    "end": 10.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.72,
+    "logprob": 0
+   },
+   {
+    "end": 11.28,
+    "text": "في",
+    "type": "word",
+    "start": 10.72,
+    "logprob": 0
+   },
+   {
+    "end": 11.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.28,
+    "logprob": 0
+   },
+   {
+    "end": 11.28,
+    "text": "سلسلة",
+    "type": "word",
+    "start": 11.28,
+    "logprob": 0
+   },
+   {
+    "end": 11.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.28,
+    "logprob": 0
+   },
+   {
+    "end": 11.44,
+    "text": "من",
+    "type": "word",
+    "start": 11.28,
+    "logprob": 0
+   },
+   {
+    "end": 11.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.44,
+    "logprob": 0
+   },
+   {
+    "end": 11.84,
+    "text": "جرايم",
+    "type": "word",
+    "start": 11.44,
+    "logprob": 0
+   },
+   {
+    "end": 12,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.84,
+    "logprob": 0
+   },
+   {
+    "end": 12.08,
+    "text": "التار",
+    "type": "word",
+    "start": 12,
+    "logprob": 0
+   },
+   {
+    "end": 12.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.08,
+    "logprob": 0
+   },
+   {
+    "end": 13.36,
+    "text": "وهرب",
+    "type": "word",
+    "start": 12.8,
+    "logprob": 0
+   },
+   {
+    "end": 13.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.36,
+    "logprob": 0
+   },
+   {
+    "end": 13.68,
+    "text": "للجبل",
+    "type": "word",
+    "start": 13.36,
+    "logprob": 0
+   },
+   {
+    "end": 13.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.68,
+    "logprob": 0
+   },
+   {
+    "end": 13.84,
+    "text": "من",
+    "type": "word",
+    "start": 13.68,
+    "logprob": 0
+   },
+   {
+    "end": 13.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.84,
+    "logprob": 0
+   },
+   {
+    "end": 14.4,
+    "text": "سنين",
+    "type": "word",
+    "start": 13.84,
+    "logprob": 0
+   },
+   {
+    "end": 14.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.4,
+    "logprob": 0
+   },
+   {
+    "end": 15.12,
+    "text": "وساب",
+    "type": "word",
+    "start": 14.8,
+    "logprob": 0
+   },
+   {
+    "end": 15.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.12,
+    "logprob": 0
+   },
+   {
+    "end": 15.52,
+    "text": "أسرته",
+    "type": "word",
+    "start": 15.12,
+    "logprob": 0
+   },
+   {
+    "end": 15.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.52,
+    "logprob": 0
+   },
+   {
+    "end": 16.08,
+    "text": "تواجه",
+    "type": "word",
+    "start": 15.6,
+    "logprob": 0
+   },
+   {
+    "end": 16.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 16.08,
+    "logprob": 0
+   },
+   {
+    "end": 16.08,
+    "text": "الحياة",
+    "type": "word",
+    "start": 16.08,
+    "logprob": 0
+   },
+   {
+    "end": 16.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 16.08,
+    "logprob": 0
+   },
+   {
+    "end": 17.52,
+    "text": "لوحدها",
+    "type": "word",
+    "start": 16.08,
+    "logprob": 0
+   },
+   {
+    "end": 17.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.52,
+    "logprob": 0
+   },
+   {
+    "end": 17.68,
+    "text": "أم",
+    "type": "word",
+    "start": 17.52,
+    "logprob": 0
+   },
+   {
+    "end": 17.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.68,
+    "logprob": 0
+   },
+   {
+    "end": 17.92,
+    "text": "الطفل",
+    "type": "word",
+    "start": 17.76,
+    "logprob": 0
+   },
+   {
+    "end": 17.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.92,
+    "logprob": 0
+   },
+   {
+    "end": 18.8,
+    "text": "لما",
+    "type": "word",
+    "start": 17.92,
+    "logprob": 0
+   },
+   {
+    "end": 18.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 18.8,
+    "logprob": 0
+   },
+   {
+    "end": 19.04,
+    "text": "عرفت",
+    "type": "word",
+    "start": 18.8,
+    "logprob": 0
+   },
+   {
+    "end": 19.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 19.04,
+    "logprob": 0
+   },
+   {
+    "end": 19.2,
+    "text": "باللي",
+    "type": "word",
+    "start": 19.04,
+    "logprob": 0
+   },
+   {
+    "end": 19.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 19.2,
+    "logprob": 0
+   },
+   {
+    "end": 19.52,
+    "text": "حصل",
+    "type": "word",
+    "start": 19.2,
+    "logprob": 0
+   },
+   {
+    "end": 19.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 19.52,
+    "logprob": 0
+   },
+   {
+    "end": 20.16,
+    "text": "خافت",
+    "type": "word",
+    "start": 19.52,
+    "logprob": 0
+   },
+   {
+    "end": 20.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 20.16,
+    "logprob": 0
+   },
+   {
+    "end": 21.28,
+    "text": "وهربت",
+    "type": "word",
+    "start": 20.16,
+    "logprob": 0
+   },
+   {
+    "end": 21.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 21.28,
+    "logprob": 0
+   },
+   {
+    "end": 21.52,
+    "text": "هي",
+    "type": "word",
+    "start": 21.44,
+    "logprob": 0
+   },
+   {
+    "end": 21.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 21.52,
+    "logprob": 0
+   },
+   {
+    "end": 22,
+    "text": "كمان",
+    "type": "word",
+    "start": 21.6,
+    "logprob": 0
+   },
+   {
+    "end": 22.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 22,
+    "logprob": 0
+   },
+   {
+    "end": 23.12,
+    "text": "والولد",
+    "type": "word",
+    "start": 22.8,
+    "logprob": 0
+   },
+   {
+    "end": 23.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 23.12,
+    "logprob": 0
+   },
+   {
+    "end": 23.68,
+    "text": "الصغير",
+    "type": "word",
+    "start": 23.12,
+    "logprob": 0
+   },
+   {
+    "end": 23.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 23.68,
+    "logprob": 0
+   },
+   {
+    "end": 24,
+    "text": "لقى",
+    "type": "word",
+    "start": 23.68,
+    "logprob": 0
+   },
+   {
+    "end": 24,
+    "text": " ",
+    "type": "spacing",
+    "start": 24,
+    "logprob": 0
+   },
+   {
+    "end": 24.24,
+    "text": "نفسه",
+    "type": "word",
+    "start": 24,
+    "logprob": 0
+   },
+   {
+    "end": 24.304,
+    "text": " ",
+    "type": "spacing",
+    "start": 24.24,
+    "logprob": 0
+   },
+   {
+    "end": 24.368,
+    "text": "لوحده",
+    "type": "word",
+    "start": 24.304,
+    "logprob": 0
+   },
+   {
+    "end": 24.432,
+    "text": " ",
+    "type": "spacing",
+    "start": 24.368,
+    "logprob": 0
+   },
+   {
+    "end": 24.496,
+    "text": "وسط",
+    "type": "word",
+    "start": 24.432,
+    "logprob": 0
+   },
+   {
+    "end": 24.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 24.496,
+    "logprob": 0
+   },
+   {
+    "end": 24.64,
+    "text": "رجال",
+    "type": "word",
+    "start": 24.56,
+    "logprob": 0
+   },
+   {
+    "end": 24.64,
+    "text": " ",
+    "type": "spacing",
+    "start": 24.64,
+    "logprob": 0
+   },
+   {
+    "end": 24.8,
+    "text": "الشرطة",
+    "type": "word",
+    "start": 24.64,
+    "logprob": 0
+   },
+   {
+    "end": 24.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 24.8,
+    "logprob": 0
+   },
+   {
+    "end": 25.12,
+    "text": "مش",
+    "type": "word",
+    "start": 24.8,
+    "logprob": 0
+   },
+   {
+    "end": 25.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 25.12,
+    "logprob": 0
+   },
+   {
+    "end": 27.36,
+    "text": "فاهم",
+    "type": "word",
+    "start": 25.12,
+    "logprob": 0
+   },
+   {
+    "end": 27.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 27.36,
+    "logprob": 0
+   },
+   {
+    "end": 27.36,
+    "text": "هو",
+    "type": "word",
+    "start": 27.36,
+    "logprob": 0
+   },
+   {
+    "end": 27.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 27.36,
+    "logprob": 0
+   },
+   {
+    "end": 27.92,
+    "text": "عامل",
+    "type": "word",
+    "start": 27.36,
+    "logprob": 0
+   },
+   {
+    "end": 28.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 27.92,
+    "logprob": 0
+   },
+   {
+    "end": 28.88,
+    "text": "ايه",
+    "type": "word",
+    "start": 28.8,
+    "logprob": 0
+   },
+   {
+    "end": 28.88,
+    "text": " ",
+    "type": "spacing",
+    "start": 28.88,
+    "logprob": 0
+   },
+   {
+    "end": 29.28,
+    "text": "الضابط",
+    "type": "word",
+    "start": 28.88,
+    "logprob": 0
+   },
+   {
+    "end": 29.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 29.28,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": "بص",
+    "type": "word",
+    "start": 29.28,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": "للطفل",
+    "type": "word",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": "وفكر",
+    "type": "word",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": "هو",
+    "type": "word",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": "إيه",
+    "type": "word",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": "ذنب",
+    "type": "word",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": "طفل",
+    "type": "word",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": "عنده",
+    "type": "word",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 29.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 30.4,
+    "text": "سبع",
+    "type": "word",
+    "start": 29.36,
+    "logprob": 0
+   },
+   {
+    "end": 30.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 30.4,
+    "logprob": 0
+   },
+   {
+    "end": 33.84,
+    "text": "سنين",
+    "type": "word",
+    "start": 30.4,
+    "logprob": 0
+   },
+   {
+    "end": 34.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 33.84,
+    "logprob": 0
+   },
+   {
+    "end": 34.24,
+    "text": "في",
+    "type": "word",
+    "start": 34.16,
+    "logprob": 0
+   },
+   {
+    "end": 34.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 34.24,
+    "logprob": 0
+   },
+   {
+    "end": 34.4,
+    "text": "كل",
+    "type": "word",
+    "start": 34.24,
+    "logprob": 0
+   },
+   {
+    "end": 34.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 34.4,
+    "logprob": 0
+   },
+   {
+    "end": 34.56,
+    "text": "اللي",
+    "type": "word",
+    "start": 34.4,
+    "logprob": 0
+   },
+   {
+    "end": 34.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 34.56,
+    "logprob": 0
+   },
+   {
+    "end": 34.8,
+    "text": "بيعمله",
+    "type": "word",
+    "start": 34.56,
+    "logprob": 0
+   },
+   {
+    "end": 35.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 34.8,
+    "logprob": 0
+   },
+   {
+    "end": 35.68,
+    "text": "أبوه",
+    "type": "word",
+    "start": 35.12,
+    "logprob": 0
+   },
+   {
+    "end": 35.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 35.68,
+    "logprob": 0
+   },
+   {
+    "end": 35.68,
+    "text": "وخاله",
+    "type": "word",
+    "start": 35.68,
+    "logprob": 0
+   },
+   {
+    "end": 35.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 35.68,
+    "logprob": 0
+   },
+   {
+    "end": 35.68,
+    "text": "وبعد",
+    "type": "word",
+    "start": 35.68,
+    "logprob": 0
+   },
+   {
+    "end": 35.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 35.68,
+    "logprob": 0
+   },
+   {
+    "end": 37.44,
+    "text": "استئذان",
+    "type": "word",
+    "start": 35.68,
+    "logprob": 0
+   },
+   {
+    "end": 37.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 37.44,
+    "logprob": 0
+   },
+   {
+    "end": 38.72,
+    "text": "النيابة",
+    "type": "word",
+    "start": 37.44,
+    "logprob": 0
+   },
+   {
+    "end": 38.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 38.72,
+    "logprob": 0
+   },
+   {
+    "end": 38.96,
+    "text": "قرر",
+    "type": "word",
+    "start": 38.72,
+    "logprob": 0
+   },
+   {
+    "end": 38.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 38.96,
+    "logprob": 0
+   },
+   {
+    "end": 39.36,
+    "text": "يسلم",
+    "type": "word",
+    "start": 38.96,
+    "logprob": 0
+   },
+   {
+    "end": 39.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 39.36,
+    "logprob": 0
+   },
+   {
+    "end": 39.92,
+    "text": "الطفل",
+    "type": "word",
+    "start": 39.52,
+    "logprob": 0
+   },
+   {
+    "end": 39.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 39.92,
+    "logprob": 0
+   },
+   {
+    "end": 40.8,
+    "text": "لأخته",
+    "type": "word",
+    "start": 39.92,
+    "logprob": 0
+   },
+   {
+    "end": 40.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 40.8,
+    "logprob": 0
+   },
+   {
+    "end": 41.36,
+    "text": "الكبيرة",
+    "type": "word",
+    "start": 40.8,
+    "logprob": 0
+   },
+   {
+    "end": 41.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 41.36,
+    "logprob": 0
+   },
+   {
+    "end": 41.84,
+    "text": "بإجراءات",
+    "type": "word",
+    "start": 41.36,
+    "logprob": 0
+   },
+   {
+    "end": 41.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 41.84,
+    "logprob": 0
+   },
+   {
+    "end": 42.4,
+    "text": "منفصلة",
+    "type": "word",
+    "start": 41.84,
+    "logprob": 0
+   },
+   {
+    "end": 42.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 42.4,
+    "logprob": 0
+   },
+   {
+    "end": 42.56,
+    "text": "عن",
+    "type": "word",
+    "start": 42.4,
+    "logprob": 0
+   },
+   {
+    "end": 42.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 42.56,
+    "logprob": 0
+   },
+   {
+    "end": 43.2,
+    "text": "قضية",
+    "type": "word",
+    "start": 42.56,
+    "logprob": 0
+   },
+   {
+    "end": 43.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 43.2,
+    "logprob": 0
+   },
+   {
+    "end": 43.52,
+    "text": "السلاح",
+    "type": "word",
+    "start": 43.2,
+    "logprob": 0
+   },
+   {
+    "end": 43.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 43.52,
+    "logprob": 0
+   },
+   {
+    "end": 43.84,
+    "text": "وضرب",
+    "type": "word",
+    "start": 43.52,
+    "logprob": 0
+   },
+   {
+    "end": 43.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 43.84,
+    "logprob": 0
+   },
+   {
+    "end": 44.16,
+    "text": "النار",
+    "type": "word",
+    "start": 43.84,
+    "logprob": 0
+   },
+   {
+    "end": 44.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 44.16,
+    "logprob": 0
+   },
+   {
+    "end": 45.36,
+    "text": "البنت",
+    "type": "word",
+    "start": 44.16,
+    "logprob": 0
+   },
+   {
+    "end": 45.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 45.36,
+    "logprob": 0
+   },
+   {
+    "end": 45.68,
+    "text": "أخدت",
+    "type": "word",
+    "start": 45.36,
+    "logprob": 0
+   },
+   {
+    "end": 45.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 45.68,
+    "logprob": 0
+   },
+   {
+    "end": 46.24,
+    "text": "أخوها",
+    "type": "word",
+    "start": 45.68,
+    "logprob": 0
+   },
+   {
+    "end": 46.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 46.24,
+    "logprob": 0
+   },
+   {
+    "end": 46.96,
+    "text": "ومشيت",
+    "type": "word",
+    "start": 46.24,
+    "logprob": 0
+   },
+   {
+    "end": 46.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 46.96,
+    "logprob": 0
+   },
+   {
+    "end": 47.28,
+    "text": "وهي",
+    "type": "word",
+    "start": 46.96,
+    "logprob": 0
+   },
+   {
+    "end": 47.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 47.28,
+    "logprob": 0
+   },
+   {
+    "end": 47.76,
+    "text": "بتشكر",
+    "type": "word",
+    "start": 47.28,
+    "logprob": 0
+   },
+   {
+    "end": 47.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 47.76,
+    "logprob": 0
+   },
+   {
+    "end": 48.4,
+    "text": "الضابط",
+    "type": "word",
+    "start": 47.76,
+    "logprob": 0
+   },
+   {
+    "end": 48.74,
+    "text": " ",
+    "type": "spacing",
+    "start": 48.4,
+    "logprob": 0
+   },
+   {
+    "end": 49.08,
+    "text": "بالنسبة",
+    "type": "word",
+    "start": 48.74,
+    "logprob": 0
+   },
+   {
+    "end": 49.42,
+    "text": " ",
+    "type": "spacing",
+    "start": 49.08,
+    "logprob": 0
+   },
+   {
+    "end": 49.76,
+    "text": "له",
+    "type": "word",
+    "start": 49.42,
+    "logprob": 0
+   },
+   {
+    "end": 49.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 49.76,
+    "logprob": 0
+   },
+   {
+    "end": 50.4,
+    "text": "الموضوع",
+    "type": "word",
+    "start": 49.76,
+    "logprob": 0
+   },
+   {
+    "end": 50.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 50.4,
+    "logprob": 0
+   },
+   {
+    "end": 51.76,
+    "text": "انتهى",
+    "type": "word",
+    "start": 50.56,
+    "logprob": 0
+   },
+   {
+    "end": 51.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 51.76,
+    "logprob": 0
+   },
+   {
+    "end": 51.76,
+    "text": "لكن",
+    "type": "word",
+    "start": 51.76,
+    "logprob": 0
+   },
+   {
+    "end": 51.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 51.76,
+    "logprob": 0
+   },
+   {
+    "end": 52.56,
+    "text": "بالنسبة",
+    "type": "word",
+    "start": 51.76,
+    "logprob": 0
+   },
+   {
+    "end": 52.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 52.56,
+    "logprob": 0
+   },
+   {
+    "end": 52.56,
+    "text": "لشخص",
+    "type": "word",
+    "start": 52.56,
+    "logprob": 0
+   },
+   {
+    "end": 52.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 52.56,
+    "logprob": 0
+   },
+   {
+    "end": 53.04,
+    "text": "تاني",
+    "type": "word",
+    "start": 52.56,
+    "logprob": 0
+   },
+   {
+    "end": 53.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 53.04,
+    "logprob": 0
+   },
+   {
+    "end": 54.16,
+    "text": "الموضوع",
+    "type": "word",
+    "start": 53.84,
+    "logprob": 0
+   },
+   {
+    "end": 54.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 54.16,
+    "logprob": 0
+   },
+   {
+    "end": 54.4,
+    "text": "كان",
+    "type": "word",
+    "start": 54.24,
+    "logprob": 0
+   },
+   {
+    "end": 54.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 54.4,
+    "logprob": 0
+   },
+   {
+    "end": 54.64,
+    "text": "لسه",
+    "type": "word",
+    "start": 54.4,
+    "logprob": 0
+   },
+   {
+    "end": 54.64,
+    "text": " ",
+    "type": "spacing",
+    "start": 54.64,
+    "logprob": 0
+   },
+   {
+    "end": 55.04,
+    "text": "بيبدأ",
+    "type": "word",
+    "start": 54.64,
+    "logprob": 0
+   }
+  ],
+  "language_code": "ara",
+  "transcription_id": "046VCPt0ow2No8xGKeAX",
+  "audio_duration_secs": 55.2150625,
+  "language_probability": 1
+ },
+ "created_at": "2026-12-21T04:48:22.743933Z",
+ "updated_at": "2026-12-21T04:48:33.548505Z"
+}

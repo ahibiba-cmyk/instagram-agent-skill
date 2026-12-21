@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar"><head><meta charset="utf-8"><title>مطرود الجبل — render</title>
+<link rel="stylesheet" href="fonts/cairo/500.css"><link rel="stylesheet" href="fonts/cairo/600.css">
+<link rel="stylesheet" href="fonts/cairo/700.css"><link rel="stylesheet" href="fonts/cairo/800.css">
+<link rel="stylesheet" href="fonts/cairo/900.css"><link rel="stylesheet" href="fonts/tajawal/500.css">
+<link rel="stylesheet" href="fonts/tajawal/700.css"><link rel="stylesheet" href="fonts/tajawal/800.css">
+<style>
+  html,body{margin:0;padding:0;background:#000;overflow:hidden}
+  #stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:#0B1020}
+  .scene{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;display:none}
+  .cam{position:absolute;left:0;top:0;width:1920px;height:1080px}
+  .layer{position:absolute;left:0;top:0;overflow:visible}
+  .textlayer{position:absolute;left:0;top:0;width:1920px;height:1080px}
+  .tw{position:absolute;width:0;height:0}
+  .ti{position:absolute;white-space:nowrap}
+  #vignette{position:absolute;inset:0;pointer-events:none;z-index:9000;
+    background:radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 56%, rgba(0,0,0,.38) 100%)}
+  #grain{position:absolute;inset:0;z-index:9001;opacity:.06;mix-blend-mode:overlay;pointer-events:none}
+  #flash{position:absolute;inset:0;z-index:8999;pointer-events:none}
+</style></head>
+<body><div id="stage"><div id="flash"></div><div id="vignette"></div><div id="grain"></div></div>
+<script src="timeline.js"></script>
+<script src="engine.js"></script>
+<script src="art.js"></script>
+<script src="art2.js"></script>
+<script src="scenes_a.js"></script>
+<script src="scenes_b.js"></script>
+<script src="scenes_c.js"></script>
+<script src="scenes_d.js"></script>
+<script src="main.js"></script>
+</body></html>
