@@ -1,7 +1,7 @@
 """Procedural sound effects. Every cue name in sfx_sheet.json has a generator here.
 Each generator returns a stereo array (2, n) peak-normalised to 1.0."""
 import numpy as np
-from dsp import (SR, nsamp, tax, m2f, lp, hp, bp, reson, tv_band, osc, table, pan,
+from dsp import (SR, nsamp, tax, m2f, lp, hp, bp, reson, tv_band, osc, table, pan, onepole,
                  sine_sweep, make_ir, reverb, ramp_in, ramp_out, asr)
 
 PENTA = [0, 2, 4, 7, 9, 12, 14, 16, 19, 21]
@@ -535,15 +535,175 @@ def punch(rng, **_):
     return with_room(st(norm(x)), 0.14)
 
 
+# ------------------------------------------------------------------- bedtime set (soft, slow attacks, no hits)
+def soft_env(n, a, r):
+    """raised-cosine attack and release: nothing starts or stops abruptly"""
+    e = np.ones(n)
+    na, nr = min(n, nsamp(a)), min(n, nsamp(r))
+    e[:na] = 0.5 - 0.5 * np.cos(np.pi * np.arange(na) / max(1, na))
+    e[n - nr:] *= 0.5 + 0.5 * np.cos(np.pi * np.arange(nr) / max(1, nr))
+    return e
+
+
+def cloth(rng, **_):
+    """Fabric moved: a soft, breathy brush of filtered noise."""
+    d = rng.uniform(0.7, 1.0)
+    n = nsamp(d)
+    t = tax(n)
+    x = bp(rng.standard_normal(n), 500, 3000, 2) * (0.6 + 0.4 * np.sin(2 * np.pi * rng.uniform(3, 6) * t) ** 2)
+    return with_room(st(norm(x * soft_env(n, 0.15, 0.4)), rng.uniform(-0.2, 0.2)), 0.12)
+
+
+def chimeSoft(rng, **_):
+    """A distant, gentle bell tone (a fifth), slow decay."""
+    d = 3.5
+    n = nsamp(d)
+    t = tax(n)
+    x = np.zeros(n)
+    for f, a in ((587.3, 1.0), (880.0, 0.5), (1174.7, 0.18)):
+        x += a * np.sin(2 * np.pi * f * t) * np.exp(-t / 1.3)
+    x = lp(x, 3000) * soft_env(n, 0.03, 0.6)
+    return with_room(st(norm(x), 0.0), 0.35)
+
+
+def windSoft(rng, **_):
+    """A long soft gust: low filtered noise swelling and settling."""
+    d = 6.0
+    n = nsamp(d)
+    t = tax(n)
+    x = tv_band(rng.standard_normal(n), 380 + 220 * np.sin(np.pi * t / d), bw_oct=1.4)
+    return with_room(moving_pan(norm(x * soft_env(n, 2.2, 2.6)), -0.4, 0.4), 0.1)
+
+
+def hoof(rng, k=0, **_):
+    """A hoof on soft earth, far off: a dull low thud."""
+    n = nsamp(0.22)
+    t = tax(n)
+    x = lp(rng.standard_normal(n), 260, 2) * np.exp(-t / 0.03) + 0.5 * np.sin(2 * np.pi * rng.uniform(70, 95) * t) * np.exp(-t / 0.04)
+    x *= 1 - np.exp(-t / 0.006)
+    return with_room(st(norm(x), rng.uniform(-0.3, 0.3)), 0.08)
+
+
+def engineLow(rng, **_):
+    """A distant pickup idling and rolling: a low, steady hum."""
+    d = 4.0
+    n = nsamp(d)
+    t = tax(n)
+    f0 = 30 * (1 + 0.04 * np.sin(2 * np.pi * 0.4 * t))
+    tone = lp(osc(table(10, 1.3), 1.0, n, rng.random(), fm=f0), 420, 4)
+    road = lp(rng.standard_normal(n), 260, 2) * 0.5
+    return with_room(st(norm((tone + road) * soft_env(n, 1.2, 1.6)), 0.0), 0.08)
+
+
+def paper(rng, **_):
+    """A sheet of paper laid down: a short, soft slide."""
+    n = nsamp(0.5)
+    x = bp(rng.standard_normal(n), 1200, 5000, 2)
+    return with_room(st(norm(x * soft_env(n, 0.06, 0.3)), rng.uniform(-0.2, 0.2)), 0.12)
+
+
+def phoneSoft(rng, **_):
+    """A muted old phone purr: two close low tones, soft attack (never a sharp ring)."""
+    d = 1.1
+    n = nsamp(d)
+    t = tax(n)
+    x = (np.sin(2 * np.pi * 420 * t) + np.sin(2 * np.pi * 452 * t)) * (0.55 + 0.45 * np.sin(2 * np.pi * 16 * t))
+    x = lp(x, 1400) * soft_env(n, 0.18, 0.35)
+    return with_room(st(norm(x), 0.15), 0.3)
+
+
+def handset(rng, **_):
+    """The receiver lifted or set down, gently: a muffled plastic tap."""
+    n = nsamp(0.25)
+    t = tax(n)
+    x = lp(rng.standard_normal(n), 900, 2) * np.exp(-t / 0.02) + 0.3 * np.sin(2 * np.pi * 180 * t) * np.exp(-t / 0.03)
+    x *= 1 - np.exp(-t / 0.004)
+    return with_room(st(norm(x), 0.1), 0.15)
+
+
+def pen(rng, **_):
+    """A pen writing: soft, quick scratchy strokes."""
+    d = 2.6
+    n = nsamp(d)
+    t = tax(n)
+    strokes = (np.sin(2 * np.pi * 3.1 * t) > -0.2).astype(float)
+    x = bp(rng.standard_normal(n), 2500, 7000, 2) * onepole(strokes, 0.02)
+    return with_room(st(norm(x * soft_env(n, 0.1, 0.4)), 0.1), 0.1)
+
+
+def clockRun(rng, **_):
+    """Time passing: a soft, slowing run of muted wooden ticks."""
+    d = 3.6
+    n = nsamp(d)
+    x = np.zeros(n)
+    tt, step_ = 0.0, 0.16
+    while tt < d - 0.1:
+        m = nsamp(0.05)
+        tk = tax(m)
+        b = bp(rng.standard_normal(m), 900, 2600, 2) * np.exp(-tk / 0.008)
+        i = nsamp(tt)
+        x[i:i + m] += b[:n - i]
+        tt += step_
+        step_ *= 1.06
+    return with_room(st(norm(x * soft_env(n, 0.3, 1.2)), 0.0), 0.2)
+
+
+def fire(rng, **_):
+    """A small fire: low roar and a few soft crackles (no snaps)."""
+    d = 5.0
+    n = nsamp(d)
+    t = tax(n)
+    x = lp(rng.standard_normal(n), 500, 2) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.7 * t))
+    for _ in range(int(rng.integers(10, 16))):
+        i = nsamp(rng.uniform(0.2, d - 0.3))
+        m = nsamp(0.03)
+        x[i:i + m] += bp(rng.standard_normal(m), 600, 2400, 2) * np.hanning(m) * rng.uniform(0.6, 1.5)
+    return with_room(st(norm(x * soft_env(n, 1.4, 2.0)), rng.uniform(-0.2, 0.2)), 0.1)
+
+
+def waterSoft(rng, **_):
+    """River water lapping at the bank."""
+    d = 6.0
+    n = nsamp(d)
+    t = tax(n)
+    x = tv_band(rng.standard_normal(n), 700 + 300 * np.sin(2 * np.pi * 0.35 * t) ** 2, bw_oct=1.2)
+    x *= 0.6 + 0.4 * np.sin(2 * np.pi * 0.5 * t + rng.uniform(0, 6)) ** 2
+    return with_room(moving_pan(norm(x * soft_env(n, 2.0, 2.5)), -0.3, 0.3), 0.1)
+
+
+def oar(rng, **_):
+    """An oar dipping into still water: a soft swish and a small gurgle."""
+    d = 1.6
+    n = nsamp(d)
+    t = tax(n)
+    x = bp(rng.standard_normal(n), 400, 2000, 2) * np.exp(-((t - 0.35) / 0.18) ** 2)
+    x += 0.4 * np.sin(2 * np.pi * (300 + 200 * np.exp(-t / 0.1)) * t) * np.exp(-((t - 0.45) / 0.08) ** 2)
+    return with_room(st(norm(x), 0.2), 0.2)
+
+
+def cupFall(rng, **_):
+    """A tea glass tipping onto sand: a soft dull tap and a short pour (no shatter)."""
+    n = nsamp(1.2)
+    t = tax(n)
+    x = lp(rng.standard_normal(n), 700, 2) * np.exp(-t / 0.03) * 0.8
+    x += bp(rng.standard_normal(n), 800, 3000, 2) * np.exp(-((t - 0.4) / 0.25) ** 2) * 0.35
+    x *= 1 - np.exp(-t / 0.005)
+    return with_room(st(norm(x), -0.1), 0.15)
+
+
 GEN = dict(pop=pop, swipe=swipe, click=click, whoosh=whoosh, clink=clink, ding=ding, chime=chime,
            tick=tick, notif=notif, clack=clack, riser=riser, hit=hit, crack=crack, thud=thud,
            glitch=glitch, page=page, buzz=buzz, stamp=stamp, lock=lock, unlock=unlock, door=door,
            knock=knock, shatter=shatter, gate=gate, murmur=murmur, shh=shh, engine=engine, hiss=hiss,
-           rustle=rustle, step=step, horn=horn, chirp=chirp, whistle=whistle, punch=punch)
+           rustle=rustle, step=step, horn=horn, chirp=chirp, whistle=whistle, punch=punch,
+           cloth=cloth, chimeSoft=chimeSoft, windSoft=windSoft, hoof=hoof, engineLow=engineLow, paper=paper, phoneSoft=phoneSoft,
+           handset=handset, pen=pen, clockRun=clockRun, fire=fire, waterSoft=waterSoft, oar=oar, cupFall=cupFall)
 
 # Peak level of each type in dBFS before the per-cue gain from the sheet.
 LEVEL = dict(pop=-15, swipe=-17, click=-16, whoosh=-14, clink=-17, ding=-15, hit=-7, chime=-15,
              tick=-17, notif=-12, clack=-15, riser=-13, crack=-11, thud=-10, glitch=-15, page=-16,
              buzz=-12, stamp=-9, lock=-12, door=-11, knock=-11, shatter=-8, gate=-10, murmur=-20,
              shh=-17, unlock=-12, engine=-14, hiss=-17, rustle=-17, step=-17, horn=-14,
-             chirp=-11, whistle=-14, punch=-8)
+             chirp=-11, whistle=-14, punch=-8,
+             cloth=-15, chimeSoft=-16, windSoft=-12, hoof=-15, engineLow=-12, paper=-15, phoneSoft=-14, handset=-15,
+             pen=-16, clockRun=-15, fire=-12, waterSoft=-12, oar=-14, cupFall=-14)

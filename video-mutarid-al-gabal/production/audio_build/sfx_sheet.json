@@ -1,0 +1,656 @@
+{
+ "sfx": [
+  {
+   "name": "step",
+   "t": 11.38,
+   "gain": 0.25
+  },
+  {
+   "name": "step",
+   "t": 12.28,
+   "gain": 0.22
+  },
+  {
+   "name": "step",
+   "t": 24.54,
+   "gain": 0.22
+  },
+  {
+   "name": "rustle",
+   "t": 5.77,
+   "gain": 0.3
+  },
+  {
+   "name": "cloth",
+   "t": 27.74,
+   "gain": 0.35
+  },
+  {
+   "name": "chimeSoft",
+   "t": 37.404,
+   "gain": 0.25
+  },
+  {
+   "name": "page",
+   "t": 43.084,
+   "gain": 0.2
+  },
+  {
+   "name": "windSoft",
+   "t": 48.644,
+   "gain": 0.35
+  },
+  {
+   "name": "step",
+   "t": 64.884,
+   "gain": 0.18
+  },
+  {
+   "name": "step",
+   "t": 65.684,
+   "gain": 0.16
+  },
+  {
+   "name": "door",
+   "t": 74.884,
+   "gain": 0.25
+  },
+  {
+   "name": "step",
+   "t": 75.384,
+   "gain": 0.18
+  },
+  {
+   "name": "step",
+   "t": 76.184,
+   "gain": 0.18
+  },
+  {
+   "name": "step",
+   "t": 76.984,
+   "gain": 0.18
+  },
+  {
+   "name": "step",
+   "t": 77.784,
+   "gain": 0.18
+  },
+  {
+   "name": "hoof",
+   "t": 104.852,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 105.272,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 105.692,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 106.112,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 106.532,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 106.952,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 107.372,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 107.792,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 108.212,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 108.632,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 109.052,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 109.472,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 109.892,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 110.312,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 110.732,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 111.152,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 111.572,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 111.992,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 112.412,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 112.832,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 113.252,
+   "gain": 0.12
+  },
+  {
+   "name": "hoof",
+   "t": 113.672,
+   "gain": 0.12
+  },
+  {
+   "name": "engineLow",
+   "t": 83.842,
+   "gain": 0.22
+  },
+  {
+   "name": "rustle",
+   "t": 128.602,
+   "gain": 0.35
+  },
+  {
+   "name": "rustle",
+   "t": 129.402,
+   "gain": 0.25
+  },
+  {
+   "name": "hoof",
+   "t": 96.542,
+   "gain": 0.1
+  },
+  {
+   "name": "hoof",
+   "t": 97.442,
+   "gain": 0.1
+  },
+  {
+   "name": "hoof",
+   "t": 98.402,
+   "gain": 0.1
+  },
+  {
+   "name": "paper",
+   "t": 141.705,
+   "gain": 0.25
+  },
+  {
+   "name": "paper",
+   "t": 143.225,
+   "gain": 0.25
+  },
+  {
+   "name": "windSoft",
+   "t": 140.165,
+   "gain": 0.3
+  },
+  {
+   "name": "door",
+   "t": 157.065,
+   "gain": 0.2
+  },
+  {
+   "name": "step",
+   "t": 157.365,
+   "gain": 0.15
+  },
+  {
+   "name": "step",
+   "t": 158.065,
+   "gain": 0.15
+  },
+  {
+   "name": "step",
+   "t": 158.765,
+   "gain": 0.15
+  },
+  {
+   "name": "paper",
+   "t": 174.045,
+   "gain": 0.25
+  },
+  {
+   "name": "step",
+   "t": 176.785,
+   "gain": 0.17
+  },
+  {
+   "name": "step",
+   "t": 177.385,
+   "gain": 0.17
+  },
+  {
+   "name": "step",
+   "t": 177.985,
+   "gain": 0.17
+  },
+  {
+   "name": "step",
+   "t": 178.585,
+   "gain": 0.17
+  },
+  {
+   "name": "page",
+   "t": 227.516,
+   "gain": 0.16
+  },
+  {
+   "name": "page",
+   "t": 228.292,
+   "gain": 0.16
+  },
+  {
+   "name": "page",
+   "t": 229.069,
+   "gain": 0.16
+  },
+  {
+   "name": "page",
+   "t": 229.845,
+   "gain": 0.16
+  },
+  {
+   "name": "page",
+   "t": 230.621,
+   "gain": 0.16
+  },
+  {
+   "name": "page",
+   "t": 231.398,
+   "gain": 0.16
+  },
+  {
+   "name": "phoneSoft",
+   "t": 196.634,
+   "gain": 0.16
+  },
+  {
+   "name": "handset",
+   "t": 197.864,
+   "gain": 0.22
+  },
+  {
+   "name": "handset",
+   "t": 225.274,
+   "gain": 0.22
+  },
+  {
+   "name": "windSoft",
+   "t": 233.483,
+   "gain": 0.4
+  },
+  {
+   "name": "door",
+   "t": 245.293,
+   "gain": 0.3
+  },
+  {
+   "name": "step",
+   "t": 245.593,
+   "gain": 0.2
+  },
+  {
+   "name": "step",
+   "t": 246.193,
+   "gain": 0.2
+  },
+  {
+   "name": "step",
+   "t": 246.793,
+   "gain": 0.2
+  },
+  {
+   "name": "pen",
+   "t": 271.707,
+   "gain": 0.2
+  },
+  {
+   "name": "clockRun",
+   "t": 274.723,
+   "gain": 0.2
+  },
+  {
+   "name": "door",
+   "t": 267.543,
+   "gain": 0.15
+  },
+  {
+   "name": "fire",
+   "t": 283.958,
+   "gain": 0.2
+  },
+  {
+   "name": "waterSoft",
+   "t": 283.958,
+   "gain": 0.25
+  },
+  {
+   "name": "oar",
+   "t": 293.118,
+   "gain": 0.2
+  },
+  {
+   "name": "clink",
+   "t": 301.198,
+   "gain": 0.18
+  },
+  {
+   "name": "cloth",
+   "t": 309.508,
+   "gain": 0.2
+  },
+  {
+   "name": "cupFall",
+   "t": 320.078,
+   "gain": 0.2
+  },
+  {
+   "name": "oar",
+   "t": 324.608,
+   "gain": 0.2
+  },
+  {
+   "name": "step",
+   "t": 325.688,
+   "gain": 0.14
+  },
+  {
+   "name": "step",
+   "t": 326.088,
+   "gain": 0.14
+  },
+  {
+   "name": "step",
+   "t": 326.488,
+   "gain": 0.14
+  },
+  {
+   "name": "step",
+   "t": 326.888,
+   "gain": 0.14
+  },
+  {
+   "name": "step",
+   "t": 327.288,
+   "gain": 0.14
+  },
+  {
+   "name": "step",
+   "t": 327.688,
+   "gain": 0.14
+  },
+  {
+   "name": "waterSoft",
+   "t": 341.683,
+   "gain": 0.2
+  },
+  {
+   "name": "step",
+   "t": 344.353,
+   "gain": 0.12
+  },
+  {
+   "name": "step",
+   "t": 344.853,
+   "gain": 0.12
+  },
+  {
+   "name": "step",
+   "t": 345.353,
+   "gain": 0.12
+  },
+  {
+   "name": "step",
+   "t": 345.853,
+   "gain": 0.12
+  },
+  {
+   "name": "cloth",
+   "t": 347.743,
+   "gain": 0.18
+  },
+  {
+   "name": "windSoft",
+   "t": 362.663,
+   "gain": 0.35
+  },
+  {
+   "name": "clockRun",
+   "t": 362.963,
+   "gain": 0.18
+  },
+  {
+   "name": "phoneSoft",
+   "t": 373.885,
+   "gain": 0.15
+  },
+  {
+   "name": "phoneSoft",
+   "t": 375.485,
+   "gain": 0.15
+  },
+  {
+   "name": "chimeSoft",
+   "t": 377.593,
+   "gain": 0.14
+  },
+  {
+   "name": "handset",
+   "t": 381.622,
+   "gain": 0.15
+  },
+  {
+   "name": "engineLow",
+   "t": 414.822,
+   "gain": 0.22
+  },
+  {
+   "name": "door",
+   "t": 418.142,
+   "gain": 0.18
+  },
+  {
+   "name": "rustle",
+   "t": 418.642,
+   "gain": 0.1
+  },
+  {
+   "name": "rustle",
+   "t": 419.262,
+   "gain": 0.1
+  },
+  {
+   "name": "rustle",
+   "t": 419.882,
+   "gain": 0.1
+  },
+  {
+   "name": "rustle",
+   "t": 420.502,
+   "gain": 0.1
+  },
+  {
+   "name": "rustle",
+   "t": 421.122,
+   "gain": 0.1
+  },
+  {
+   "name": "rustle",
+   "t": 421.742,
+   "gain": 0.1
+  },
+  {
+   "name": "rustle",
+   "t": 422.362,
+   "gain": 0.1
+  },
+  {
+   "name": "rustle",
+   "t": 422.982,
+   "gain": 0.1
+  },
+  {
+   "name": "rustle",
+   "t": 423.602,
+   "gain": 0.1
+  },
+  {
+   "name": "rustle",
+   "t": 424.222,
+   "gain": 0.1
+  },
+  {
+   "name": "rustle",
+   "t": 424.842,
+   "gain": 0.1
+  },
+  {
+   "name": "fire",
+   "t": 425.252,
+   "gain": 0.14
+  },
+  {
+   "name": "fire",
+   "t": 428.392,
+   "gain": 0.2
+  },
+  {
+   "name": "fire",
+   "t": 432.259,
+   "gain": 0.2
+  },
+  {
+   "name": "step",
+   "t": 432.359,
+   "gain": 0.16
+  },
+  {
+   "name": "step",
+   "t": 433.059,
+   "gain": 0.16
+  },
+  {
+   "name": "step",
+   "t": 433.759,
+   "gain": 0.16
+  },
+  {
+   "name": "cloth",
+   "t": 440.979,
+   "gain": 0.25
+  },
+  {
+   "name": "chimeSoft",
+   "t": 448.389,
+   "gain": 0.16
+  },
+  {
+   "name": "cloth",
+   "t": 451.279,
+   "gain": 0.2
+  },
+  {
+   "name": "waterSoft",
+   "t": 466.059,
+   "gain": 0.2
+  },
+  {
+   "name": "oar",
+   "t": 478.149,
+   "gain": 0.16
+  },
+  {
+   "name": "waterSoft",
+   "t": 478.149,
+   "gain": 0.22
+  },
+  {
+   "name": "engineLow",
+   "t": 486.996,
+   "gain": 0.16
+  },
+  {
+   "name": "step",
+   "t": 489.626,
+   "gain": 0.15
+  },
+  {
+   "name": "step",
+   "t": 490.026,
+   "gain": 0.15
+  },
+  {
+   "name": "step",
+   "t": 490.426,
+   "gain": 0.15
+  },
+  {
+   "name": "step",
+   "t": 490.826,
+   "gain": 0.15
+  },
+  {
+   "name": "chimeSoft",
+   "t": 501.536,
+   "gain": 0.14
+  },
+  {
+   "name": "waterSoft",
+   "t": 514.266,
+   "gain": 0.2
+  },
+  {
+   "name": "chimeSoft",
+   "t": 533.925,
+   "gain": 0.14
+  }
+ ],
+ "cues": [],
+ "total": 548.097
+}

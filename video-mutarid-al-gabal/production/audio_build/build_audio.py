@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Builds the complete soundtrack for the video.
 
-  VO (Vibi, Egyptian voice) placed at the timeline segment starts
-+ original score synthesized in music.py, ducked under the voice
-+ 374 sound effects synthesized in sfx_synth.py at the cue-sheet times
--> loudness-normalised to -14 LUFS, limited to about -1 dBTP.
+  VO (Vibi, one mature Egyptian narrator) placed at the timeline segment starts
++ the calm original score synthesized in music.py (soft piano and pads), kept 20-25 dB under the voice
+  with a slow, shallow duck (no pumping)
++ quiet ambience beds (wind, river water, crickets, a small fire) from music.py
++ soft sound effects synthesized in sfx_synth.py at the cue-sheet times (no hits, whooshes or rings)
+-> loudness-normalised to -14 LUFS, limited to about -1 dBTP. Bedtime rules: nothing sudden, nothing loud.
 
 Usage: python3 build_audio.py            (writes ../../audio/mix/*)
 """
@@ -58,7 +60,7 @@ def build_vo(TL, N):
     return vo
 
 
-def duck_curve(vo, N, depth_db=8.0, thr_db=-45.0, hold=0.35, look=0.15, att=0.12, rel=0.7):
+def duck_curve(vo, N, depth_db=4.0, thr_db=-45.0, hold=0.8, look=0.4, att=0.6, rel=1.8):
     hop = nsamp(0.01)
     nf = N // hop + 1
     p = np.pad(vo ** 2, (0, nf * hop - N)).reshape(nf, hop).mean(1)
@@ -149,20 +151,21 @@ def main():
     vo = build_vo(TL, N)
     log('2/5 score')
     music = MU.render_music(total, log=log)
-    log('3/5 sound effects')
+    log('3/5 sound effects + ambience')
     sfx = build_sfx(sheet['sfx'], N)
+    amb = MU.render_ambience(total, TL, log=log)
     log(f'  {len(sheet["sfx"])} cues placed')
 
     log('4/5 ducking + mix')
     duck, act = duck_curve(vo, N)
     music_d = music * duck
     vo2 = np.vstack([vo, vo])
-    mix = vo2 + music_d + sfx
+    mix = vo2 + music_d + sfx + amb
     g = db(TARGET_LUFS - lufs(mix))
-    mix, vo2, music_d, sfx = mix * g, vo2 * g, music_d * g, sfx * g
+    mix, vo2, music_d, sfx, amb = mix * g, vo2 * g, music_d * g, sfx * g, amb * g
     m_on = music_d[:, np.repeat(act, nsamp(0.01))[:N] > 0.5]
     log(f'  vo {lufs(vo2):.1f} LUFS | music under voice {lufs(m_on):.1f} | music overall {lufs(music_d):.1f} | '
-        f'sfx {lufs(sfx):.1f} | mix {lufs(mix):.1f}')
+        f'sfx {lufs(sfx):.1f} | ambience {lufs(amb):.1f} | mix {lufs(mix):.1f}')
 
     log('5/5 limiter + measurement')
     pre = os.path.join(OUT, '_prelimit.wav')
@@ -175,9 +178,9 @@ def main():
     I, LRA, TP = ffmpeg_measure(final)
     log(f'  final_mix.wav: {I:.1f} LUFS integrated, LRA {LRA:.1f} LU, true peak {TP:.1f} dBTP')
 
-    for nm, x in [('stem_music.wav', music_d), ('stem_sfx.wav', sfx), ('stem_vo.wav', vo2)]:
+    for nm, x in [('stem_music.wav', music_d), ('stem_sfx.wav', sfx + amb), ('stem_vo.wav', vo2)]:
         wavfile.write(os.path.join(OUT, nm), SR, x.T.astype(np.float32))
-    qa_plot(os.path.join(OUT, 'qa_levels.png'), TL, vo2, music_d, sfx, mix, total)
+    qa_plot(os.path.join(OUT, 'qa_levels.png'), TL, vo2, music_d, sfx + amb, mix, total)
     json.dump(dict(integrated_lufs=I, lra=LRA, true_peak_dbtp=TP, seconds=total, sample_rate=SR),
               open(os.path.join(OUT, 'loudness.json'), 'w'), indent=1)
     log(f'done in {time.time() - t0:.0f}s')

@@ -4,7 +4,7 @@
 set -e
 cd "$(dirname "$0")/engine"
 mkdir -p ../out/chunks ../out/logs
-B=(0 118.8 237.6 356.4 475.3)
+B=(0 137.0 274.0 411.0 548.1)
 for i in 0 1 2 3; do
   node render.js video ../out/chunks/c$i.mp4 ${B[$i]} ${B[$((i+1))]} > ../out/logs/c$i.log 2>&1 &
 done
