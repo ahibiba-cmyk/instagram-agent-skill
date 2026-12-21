@@ -1,0 +1,544 @@
+{
+ "task_id": "b8c22411-fcc6-4b82-b6de-eedf2c1de6d6",
+ "status": "completed",
+ "progress": 100,
+ "filename": "s12.mp3",
+ "audio_duration_secs": 18.337,
+ "credits_deducted": 6,
+ "result": {
+  "text": "الدنيا شابورة، والظباط انتشروا في هدوء حوالين العشش التلاتة، مستنيين إشارة الاقتحام. وفجأة، عربية تلات تربع داخلة، والعيال بتصفر، واتنين طلعوا من العشة، وبدأوا يرموا شنط سودة. زي اللي اتظبطت في الجيزة بالظبط، يعني الشغل لسه جاي طازة.",
+  "words": [
+   {
+    "end": 0.48,
+    "text": "الدنيا",
+    "type": "word",
+    "start": 0.08,
+    "logprob": 0
+   },
+   {
+    "end": 0.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.48,
+    "logprob": 0
+   },
+   {
+    "end": 1.36,
+    "text": "شابورة",
+    "type": "word",
+    "start": 0.48,
+    "logprob": 0
+   },
+   {
+    "end": 1.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.36,
+    "logprob": 0
+   },
+   {
+    "end": 2,
+    "text": "والظباط",
+    "type": "word",
+    "start": 1.36,
+    "logprob": 0
+   },
+   {
+    "end": 2,
+    "text": " ",
+    "type": "spacing",
+    "start": 2,
+    "logprob": 0
+   },
+   {
+    "end": 2.32,
+    "text": "انتشروا",
+    "type": "word",
+    "start": 2,
+    "logprob": 0
+   },
+   {
+    "end": 2.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.32,
+    "logprob": 0
+   },
+   {
+    "end": 2.56,
+    "text": "في",
+    "type": "word",
+    "start": 2.32,
+    "logprob": 0
+   },
+   {
+    "end": 2.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.56,
+    "logprob": 0
+   },
+   {
+    "end": 2.88,
+    "text": "هدوء",
+    "type": "word",
+    "start": 2.56,
+    "logprob": 0
+   },
+   {
+    "end": 2.88,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.88,
+    "logprob": 0
+   },
+   {
+    "end": 3.2,
+    "text": "حوالين",
+    "type": "word",
+    "start": 2.88,
+    "logprob": 0
+   },
+   {
+    "end": 3.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.2,
+    "logprob": 0
+   },
+   {
+    "end": 3.68,
+    "text": "العشش",
+    "type": "word",
+    "start": 3.2,
+    "logprob": 0
+   },
+   {
+    "end": 3.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.68,
+    "logprob": 0
+   },
+   {
+    "end": 4.48,
+    "text": "التلاتة",
+    "type": "word",
+    "start": 3.68,
+    "logprob": 0
+   },
+   {
+    "end": 4.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.48,
+    "logprob": 0
+   },
+   {
+    "end": 5.12,
+    "text": "مستنيين",
+    "type": "word",
+    "start": 4.48,
+    "logprob": 0
+   },
+   {
+    "end": 5.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.12,
+    "logprob": 0
+   },
+   {
+    "end": 5.36,
+    "text": "إشارة",
+    "type": "word",
+    "start": 5.12,
+    "logprob": 0
+   },
+   {
+    "end": 5.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.36,
+    "logprob": 0
+   },
+   {
+    "end": 5.6,
+    "text": "الاقتحام",
+    "type": "word",
+    "start": 5.36,
+    "logprob": 0
+   },
+   {
+    "end": 5.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.6,
+    "logprob": 0
+   },
+   {
+    "end": 6.56,
+    "text": "وفجأة",
+    "type": "word",
+    "start": 5.6,
+    "logprob": 0
+   },
+   {
+    "end": 6.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.56,
+    "logprob": 0
+   },
+   {
+    "end": 6.96,
+    "text": "عربية",
+    "type": "word",
+    "start": 6.56,
+    "logprob": 0
+   },
+   {
+    "end": 7.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.96,
+    "logprob": 0
+   },
+   {
+    "end": 8.8,
+    "text": "تلات",
+    "type": "word",
+    "start": 7.84,
+    "logprob": 0
+   },
+   {
+    "end": 8.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.8,
+    "logprob": 0
+   },
+   {
+    "end": 8.96,
+    "text": "تربع",
+    "type": "word",
+    "start": 8.8,
+    "logprob": 0
+   },
+   {
+    "end": 8.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.96,
+    "logprob": 0
+   },
+   {
+    "end": 9.44,
+    "text": "داخلة",
+    "type": "word",
+    "start": 8.96,
+    "logprob": 0
+   },
+   {
+    "end": 9.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.44,
+    "logprob": 0
+   },
+   {
+    "end": 10.24,
+    "text": "والعيال",
+    "type": "word",
+    "start": 9.84,
+    "logprob": 0
+   },
+   {
+    "end": 10.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.24,
+    "logprob": 0
+   },
+   {
+    "end": 11.2,
+    "text": "بتصفر",
+    "type": "word",
+    "start": 10.24,
+    "logprob": 0
+   },
+   {
+    "end": 11.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.2,
+    "logprob": 0
+   },
+   {
+    "end": 11.6,
+    "text": "واتنين",
+    "type": "word",
+    "start": 11.2,
+    "logprob": 0
+   },
+   {
+    "end": 11.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.6,
+    "logprob": 0
+   },
+   {
+    "end": 11.76,
+    "text": "طلعوا",
+    "type": "word",
+    "start": 11.6,
+    "logprob": 0
+   },
+   {
+    "end": 11.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.76,
+    "logprob": 0
+   },
+   {
+    "end": 12,
+    "text": "من",
+    "type": "word",
+    "start": 11.76,
+    "logprob": 0
+   },
+   {
+    "end": 12,
+    "text": " ",
+    "type": "spacing",
+    "start": 12,
+    "logprob": 0
+   },
+   {
+    "end": 12.96,
+    "text": "العشة",
+    "type": "word",
+    "start": 12,
+    "logprob": 0
+   },
+   {
+    "end": 12.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.96,
+    "logprob": 0
+   },
+   {
+    "end": 13.6,
+    "text": "وبدأوا",
+    "type": "word",
+    "start": 12.96,
+    "logprob": 0
+   },
+   {
+    "end": 13.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.6,
+    "logprob": 0
+   },
+   {
+    "end": 13.68,
+    "text": "يرموا",
+    "type": "word",
+    "start": 13.6,
+    "logprob": 0
+   },
+   {
+    "end": 13.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.68,
+    "logprob": 0
+   },
+   {
+    "end": 13.92,
+    "text": "شنط",
+    "type": "word",
+    "start": 13.68,
+    "logprob": 0
+   },
+   {
+    "end": 13.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.92,
+    "logprob": 0
+   },
+   {
+    "end": 14.24,
+    "text": "سودة",
+    "type": "word",
+    "start": 13.92,
+    "logprob": 0
+   },
+   {
+    "end": 14.64,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.24,
+    "logprob": 0
+   },
+   {
+    "end": 14.88,
+    "text": "زي",
+    "type": "word",
+    "start": 14.64,
+    "logprob": 0
+   },
+   {
+    "end": 14.88,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.88,
+    "logprob": 0
+   },
+   {
+    "end": 15.04,
+    "text": "اللي",
+    "type": "word",
+    "start": 14.88,
+    "logprob": 0
+   },
+   {
+    "end": 15.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.04,
+    "logprob": 0
+   },
+   {
+    "end": 15.36,
+    "text": "اتظبطت",
+    "type": "word",
+    "start": 15.04,
+    "logprob": 0
+   },
+   {
+    "end": 15.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.36,
+    "logprob": 0
+   },
+   {
+    "end": 15.52,
+    "text": "في",
+    "type": "word",
+    "start": 15.44,
+    "logprob": 0
+   },
+   {
+    "end": 15.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.52,
+    "logprob": 0
+   },
+   {
+    "end": 15.84,
+    "text": "الجيزة",
+    "type": "word",
+    "start": 15.68,
+    "logprob": 0
+   },
+   {
+    "end": 15.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.84,
+    "logprob": 0
+   },
+   {
+    "end": 15.92,
+    "text": "بالظبط",
+    "type": "word",
+    "start": 15.84,
+    "logprob": 0
+   },
+   {
+    "end": 15.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.92,
+    "logprob": 0
+   },
+   {
+    "end": 16.96,
+    "text": "يعني",
+    "type": "word",
+    "start": 15.92,
+    "logprob": 0
+   },
+   {
+    "end": 17.1,
+    "text": " ",
+    "type": "spacing",
+    "start": 16.96,
+    "logprob": 0
+   },
+   {
+    "end": 17.24,
+    "text": "الشغل",
+    "type": "word",
+    "start": 17.1,
+    "logprob": 0
+   },
+   {
+    "end": 17.38,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.24,
+    "logprob": 0
+   },
+   {
+    "end": 17.52,
+    "text": "لسه",
+    "type": "word",
+    "start": 17.38,
+    "logprob": 0
+   },
+   {
+    "end": 17.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.52,
+    "logprob": 0
+   },
+   {
+    "end": 17.68,
+    "text": "جاي",
+    "type": "word",
+    "start": 17.52,
+    "logprob": 0
+   },
+   {
+    "end": 17.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.68,
+    "logprob": 0
+   },
+   {
+    "end": 18,
+    "text": "طازة",
+    "type": "word",
+    "start": 17.76,
+    "logprob": 0
+   }
+  ],
+  "language_code": "ara",
+  "transcription_id": "B3D4ZioRwgl4vSxhAjRZ",
+  "audio_duration_secs": 18.2968125,
+  "language_probability": 1
+ },
+ "created_at": "2026-12-20T13:51:18.696202Z",
+ "updated_at": "2026-12-20T13:51:32.139865Z"
+}

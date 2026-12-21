@@ -1,0 +1,614 @@
+{
+ "task_id": "290dceef-5033-4506-a251-5230f86f440b",
+ "status": "completed",
+ "progress": 100,
+ "filename": "s04.mp3",
+ "audio_duration_secs": 19.017,
+ "credits_deducted": 6,
+ "result": {
+  "text": "السواق دخل، وحكى حكاية ما تخطرش على بال. قال: يا باشا، أنا شغال مع زبون محترم جدا. كل اسبوع، مرتين تلاتة، يطلبني بالاسم. يحط اربع او خمس شنط زبالة سودا في شنطة العربية، ويوصله من بيته لحد منطقة شعبية. يديني حقي، و يمشي.",
+  "words": [
+   {
+    "end": 0.56,
+    "text": "السواق",
+    "type": "word",
+    "start": 0.08,
+    "logprob": 0
+   },
+   {
+    "end": 0.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.56,
+    "logprob": 0
+   },
+   {
+    "end": 0.96,
+    "text": "دخل",
+    "type": "word",
+    "start": 0.56,
+    "logprob": 0
+   },
+   {
+    "end": 1.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.96,
+    "logprob": 0
+   },
+   {
+    "end": 1.84,
+    "text": "وحكى",
+    "type": "word",
+    "start": 1.28,
+    "logprob": 0
+   },
+   {
+    "end": 1.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.84,
+    "logprob": 0
+   },
+   {
+    "end": 2.08,
+    "text": "حكاية",
+    "type": "word",
+    "start": 1.84,
+    "logprob": 0
+   },
+   {
+    "end": 2.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.08,
+    "logprob": 0
+   },
+   {
+    "end": 2.16,
+    "text": "ما",
+    "type": "word",
+    "start": 2.08,
+    "logprob": 0
+   },
+   {
+    "end": 2.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.16,
+    "logprob": 0
+   },
+   {
+    "end": 2.64,
+    "text": "تخطرش",
+    "type": "word",
+    "start": 2.16,
+    "logprob": 0
+   },
+   {
+    "end": 2.64,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.64,
+    "logprob": 0
+   },
+   {
+    "end": 2.8,
+    "text": "على",
+    "type": "word",
+    "start": 2.64,
+    "logprob": 0
+   },
+   {
+    "end": 2.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.8,
+    "logprob": 0
+   },
+   {
+    "end": 3.04,
+    "text": "بال",
+    "type": "word",
+    "start": 2.8,
+    "logprob": 0
+   },
+   {
+    "end": 3.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.04,
+    "logprob": 0
+   },
+   {
+    "end": 4,
+    "text": "قال",
+    "type": "word",
+    "start": 3.52,
+    "logprob": 0
+   },
+   {
+    "end": 4.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 4,
+    "logprob": 0
+   },
+   {
+    "end": 4.4,
+    "text": "يا",
+    "type": "word",
+    "start": 4.32,
+    "logprob": 0
+   },
+   {
+    "end": 4.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.4,
+    "logprob": 0
+   },
+   {
+    "end": 4.8,
+    "text": "باشا",
+    "type": "word",
+    "start": 4.4,
+    "logprob": 0
+   },
+   {
+    "end": 5.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.8,
+    "logprob": 0
+   },
+   {
+    "end": 5.28,
+    "text": "أنا",
+    "type": "word",
+    "start": 5.12,
+    "logprob": 0
+   },
+   {
+    "end": 5.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.28,
+    "logprob": 0
+   },
+   {
+    "end": 5.68,
+    "text": "شغال",
+    "type": "word",
+    "start": 5.28,
+    "logprob": 0
+   },
+   {
+    "end": 5.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.68,
+    "logprob": 0
+   },
+   {
+    "end": 5.76,
+    "text": "مع",
+    "type": "word",
+    "start": 5.68,
+    "logprob": 0
+   },
+   {
+    "end": 5.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.76,
+    "logprob": 0
+   },
+   {
+    "end": 6.56,
+    "text": "زبون",
+    "type": "word",
+    "start": 5.84,
+    "logprob": 0
+   },
+   {
+    "end": 6.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.56,
+    "logprob": 0
+   },
+   {
+    "end": 6.56,
+    "text": "محترم",
+    "type": "word",
+    "start": 6.56,
+    "logprob": 0
+   },
+   {
+    "end": 6.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.56,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": "جدا",
+    "type": "word",
+    "start": 6.56,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": "كل",
+    "type": "word",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": "اسبوع",
+    "type": "word",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": "مرتين",
+    "type": "word",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 8.32,
+    "text": "تلاتة",
+    "type": "word",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 8.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.32,
+    "logprob": 0
+   },
+   {
+    "end": 9.2,
+    "text": "يطلبني",
+    "type": "word",
+    "start": 8.32,
+    "logprob": 0
+   },
+   {
+    "end": 9.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.2,
+    "logprob": 0
+   },
+   {
+    "end": 9.34,
+    "text": "بالاسم",
+    "type": "word",
+    "start": 9.2,
+    "logprob": 0
+   },
+   {
+    "end": 9.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.34,
+    "logprob": 0
+   },
+   {
+    "end": 9.62,
+    "text": "يحط",
+    "type": "word",
+    "start": 9.48,
+    "logprob": 0
+   },
+   {
+    "end": 9.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.62,
+    "logprob": 0
+   },
+   {
+    "end": 10.24,
+    "text": "اربع",
+    "type": "word",
+    "start": 9.76,
+    "logprob": 0
+   },
+   {
+    "end": 10.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.24,
+    "logprob": 0
+   },
+   {
+    "end": 10.48,
+    "text": "او",
+    "type": "word",
+    "start": 10.24,
+    "logprob": 0
+   },
+   {
+    "end": 10.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.48,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": "خمس",
+    "type": "word",
+    "start": 10.48,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 12.48,
+    "text": "شنط",
+    "type": "word",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 12.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.48,
+    "logprob": 0
+   },
+   {
+    "end": 12.8,
+    "text": "زبالة",
+    "type": "word",
+    "start": 12.48,
+    "logprob": 0
+   },
+   {
+    "end": 12.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.8,
+    "logprob": 0
+   },
+   {
+    "end": 13.2,
+    "text": "سودا",
+    "type": "word",
+    "start": 12.8,
+    "logprob": 0
+   },
+   {
+    "end": 13.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.2,
+    "logprob": 0
+   },
+   {
+    "end": 13.2,
+    "text": "في",
+    "type": "word",
+    "start": 13.2,
+    "logprob": 0
+   },
+   {
+    "end": 13.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.2,
+    "logprob": 0
+   },
+   {
+    "end": 13.52,
+    "text": "شنطة",
+    "type": "word",
+    "start": 13.2,
+    "logprob": 0
+   },
+   {
+    "end": 13.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.52,
+    "logprob": 0
+   },
+   {
+    "end": 14.16,
+    "text": "العربية",
+    "type": "word",
+    "start": 13.6,
+    "logprob": 0
+   },
+   {
+    "end": 14.64,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.16,
+    "logprob": 0
+   },
+   {
+    "end": 15.12,
+    "text": "ويوصله",
+    "type": "word",
+    "start": 14.64,
+    "logprob": 0
+   },
+   {
+    "end": 15.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.12,
+    "logprob": 0
+   },
+   {
+    "end": 15.36,
+    "text": "من",
+    "type": "word",
+    "start": 15.12,
+    "logprob": 0
+   },
+   {
+    "end": 15.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.36,
+    "logprob": 0
+   },
+   {
+    "end": 15.68,
+    "text": "بيته",
+    "type": "word",
+    "start": 15.36,
+    "logprob": 0
+   },
+   {
+    "end": 15.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.68,
+    "logprob": 0
+   },
+   {
+    "end": 15.76,
+    "text": "لحد",
+    "type": "word",
+    "start": 15.68,
+    "logprob": 0
+   },
+   {
+    "end": 15.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.76,
+    "logprob": 0
+   },
+   {
+    "end": 16.24,
+    "text": "منطقة",
+    "type": "word",
+    "start": 15.92,
+    "logprob": 0
+   },
+   {
+    "end": 16.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 16.24,
+    "logprob": 0
+   },
+   {
+    "end": 16.8,
+    "text": "شعبية",
+    "type": "word",
+    "start": 16.32,
+    "logprob": 0
+   },
+   {
+    "end": 17.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 16.8,
+    "logprob": 0
+   },
+   {
+    "end": 17.6,
+    "text": "يديني",
+    "type": "word",
+    "start": 17.2,
+    "logprob": 0
+   },
+   {
+    "end": 17.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.6,
+    "logprob": 0
+   },
+   {
+    "end": 18,
+    "text": "حقي",
+    "type": "word",
+    "start": 17.68,
+    "logprob": 0
+   },
+   {
+    "end": 18.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 18,
+    "logprob": 0
+   },
+   {
+    "end": 18.48,
+    "text": "و",
+    "type": "word",
+    "start": 18.4,
+    "logprob": 0
+   },
+   {
+    "end": 18.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 18.48,
+    "logprob": 0
+   },
+   {
+    "end": 18.96,
+    "text": "يمشي",
+    "type": "word",
+    "start": 18.48,
+    "logprob": 0
+   }
+  ],
+  "language_code": "ara",
+  "transcription_id": "GHOpKBYmXRnQ3yjTtQUe",
+  "audio_duration_secs": 18.9804375,
+  "language_probability": 1
+ },
+ "created_at": "2026-12-20T13:51:15.279706Z",
+ "updated_at": "2026-12-20T13:51:22.450159Z"
+}

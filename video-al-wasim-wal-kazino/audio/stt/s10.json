@@ -1,0 +1,936 @@
+{
+ "task_id": "5d14fafa-8779-472e-87ed-5140a811d9d9",
+ "status": "completed",
+ "progress": 100,
+ "filename": "s10.mp3",
+ "audio_duration_secs": 27.846,
+ "credits_deducted": 8,
+ "result": {
+  "text": "الراجل أول ما قعد قدامهم، اعترف بكل حاجة. قال: أنا شغال بقالي سنة، وما حدش يعرف عني حاجة. بس أنا بجيب البانجو من حتة، والحشيش من حتة تانية خالص. البانجو من سوق شعبي في مدينة السلام، من تلات عيش خشب، والحشيش من تاجر تقيل من اسكندرية، بيقضي ليلة الخميس في كازينو في شارع الهرم، يخلص ربع طن حشيش في ربع ساعة، ويكمل صهرته للصبح ويرجع اسكندرية.",
+  "words": [
+   {
+    "end": 0.56,
+    "text": "الراجل",
+    "type": "word",
+    "start": 0.08,
+    "logprob": 0
+   },
+   {
+    "end": 0.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.56,
+    "logprob": 0
+   },
+   {
+    "end": 0.8,
+    "text": "أول",
+    "type": "word",
+    "start": 0.56,
+    "logprob": 0
+   },
+   {
+    "end": 0.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.8,
+    "logprob": 0
+   },
+   {
+    "end": 1.12,
+    "text": "ما",
+    "type": "word",
+    "start": 0.8,
+    "logprob": 0
+   },
+   {
+    "end": 1.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.12,
+    "logprob": 0
+   },
+   {
+    "end": 1.36,
+    "text": "قعد",
+    "type": "word",
+    "start": 1.12,
+    "logprob": 0
+   },
+   {
+    "end": 1.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.36,
+    "logprob": 0
+   },
+   {
+    "end": 2.08,
+    "text": "قدامهم",
+    "type": "word",
+    "start": 1.36,
+    "logprob": 0
+   },
+   {
+    "end": 2.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.08,
+    "logprob": 0
+   },
+   {
+    "end": 2.56,
+    "text": "اعترف",
+    "type": "word",
+    "start": 2.24,
+    "logprob": 0
+   },
+   {
+    "end": 2.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.56,
+    "logprob": 0
+   },
+   {
+    "end": 3.04,
+    "text": "بكل",
+    "type": "word",
+    "start": 2.56,
+    "logprob": 0
+   },
+   {
+    "end": 3.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.04,
+    "logprob": 0
+   },
+   {
+    "end": 3.36,
+    "text": "حاجة",
+    "type": "word",
+    "start": 3.04,
+    "logprob": 0
+   },
+   {
+    "end": 3.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.36,
+    "logprob": 0
+   },
+   {
+    "end": 3.68,
+    "text": "قال",
+    "type": "word",
+    "start": 3.36,
+    "logprob": 0
+   },
+   {
+    "end": 3.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.68,
+    "logprob": 0
+   },
+   {
+    "end": 4.88,
+    "text": "أنا",
+    "type": "word",
+    "start": 3.68,
+    "logprob": 0
+   },
+   {
+    "end": 4.88,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.88,
+    "logprob": 0
+   },
+   {
+    "end": 5.28,
+    "text": "شغال",
+    "type": "word",
+    "start": 4.88,
+    "logprob": 0
+   },
+   {
+    "end": 5.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.28,
+    "logprob": 0
+   },
+   {
+    "end": 5.52,
+    "text": "بقالي",
+    "type": "word",
+    "start": 5.28,
+    "logprob": 0
+   },
+   {
+    "end": 5.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.52,
+    "logprob": 0
+   },
+   {
+    "end": 5.92,
+    "text": "سنة",
+    "type": "word",
+    "start": 5.52,
+    "logprob": 0
+   },
+   {
+    "end": 6.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.92,
+    "logprob": 0
+   },
+   {
+    "end": 6.56,
+    "text": "وما",
+    "type": "word",
+    "start": 6.24,
+    "logprob": 0
+   },
+   {
+    "end": 6.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.56,
+    "logprob": 0
+   },
+   {
+    "end": 6.8,
+    "text": "حدش",
+    "type": "word",
+    "start": 6.56,
+    "logprob": 0
+   },
+   {
+    "end": 6.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.8,
+    "logprob": 0
+   },
+   {
+    "end": 7.2,
+    "text": "يعرف",
+    "type": "word",
+    "start": 6.8,
+    "logprob": 0
+   },
+   {
+    "end": 7.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.2,
+    "logprob": 0
+   },
+   {
+    "end": 7.2,
+    "text": "عني",
+    "type": "word",
+    "start": 7.2,
+    "logprob": 0
+   },
+   {
+    "end": 7.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.2,
+    "logprob": 0
+   },
+   {
+    "end": 7.2,
+    "text": "حاجة",
+    "type": "word",
+    "start": 7.2,
+    "logprob": 0
+   },
+   {
+    "end": 7.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.2,
+    "logprob": 0
+   },
+   {
+    "end": 7.36,
+    "text": "بس",
+    "type": "word",
+    "start": 7.2,
+    "logprob": 0
+   },
+   {
+    "end": 7.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.36,
+    "logprob": 0
+   },
+   {
+    "end": 8.4,
+    "text": "أنا",
+    "type": "word",
+    "start": 7.36,
+    "logprob": 0
+   },
+   {
+    "end": 8.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.4,
+    "logprob": 0
+   },
+   {
+    "end": 8.64,
+    "text": "بجيب",
+    "type": "word",
+    "start": 8.4,
+    "logprob": 0
+   },
+   {
+    "end": 8.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.64,
+    "logprob": 0
+   },
+   {
+    "end": 8.96,
+    "text": "البانجو",
+    "type": "word",
+    "start": 8.72,
+    "logprob": 0
+   },
+   {
+    "end": 8.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.96,
+    "logprob": 0
+   },
+   {
+    "end": 9.12,
+    "text": "من",
+    "type": "word",
+    "start": 8.96,
+    "logprob": 0
+   },
+   {
+    "end": 9.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.12,
+    "logprob": 0
+   },
+   {
+    "end": 9.6,
+    "text": "حتة",
+    "type": "word",
+    "start": 9.12,
+    "logprob": 0
+   },
+   {
+    "end": 9.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.6,
+    "logprob": 0
+   },
+   {
+    "end": 10.48,
+    "text": "والحشيش",
+    "type": "word",
+    "start": 9.92,
+    "logprob": 0
+   },
+   {
+    "end": 10.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.48,
+    "logprob": 0
+   },
+   {
+    "end": 10.56,
+    "text": "من",
+    "type": "word",
+    "start": 10.48,
+    "logprob": 0
+   },
+   {
+    "end": 10.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.56,
+    "logprob": 0
+   },
+   {
+    "end": 10.8,
+    "text": "حتة",
+    "type": "word",
+    "start": 10.56,
+    "logprob": 0
+   },
+   {
+    "end": 10.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.8,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": "تانية",
+    "type": "word",
+    "start": 10.8,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": "خالص",
+    "type": "word",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": "البانجو",
+    "type": "word",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.36,
+    "text": "من",
+    "type": "word",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 13.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.36,
+    "logprob": 0
+   },
+   {
+    "end": 13.36,
+    "text": "سوق",
+    "type": "word",
+    "start": 13.12,
+    "logprob": 0
+   },
+   {
+    "end": 13.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.36,
+    "logprob": 0
+   },
+   {
+    "end": 13.76,
+    "text": "شعبي",
+    "type": "word",
+    "start": 13.36,
+    "logprob": 0
+   },
+   {
+    "end": 13.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.76,
+    "logprob": 0
+   },
+   {
+    "end": 13.92,
+    "text": "في",
+    "type": "word",
+    "start": 13.76,
+    "logprob": 0
+   },
+   {
+    "end": 13.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.92,
+    "logprob": 0
+   },
+   {
+    "end": 14.16,
+    "text": "مدينة",
+    "type": "word",
+    "start": 13.92,
+    "logprob": 0
+   },
+   {
+    "end": 14.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.16,
+    "logprob": 0
+   },
+   {
+    "end": 14.72,
+    "text": "السلام",
+    "type": "word",
+    "start": 14.16,
+    "logprob": 0
+   },
+   {
+    "end": 14.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.72,
+    "logprob": 0
+   },
+   {
+    "end": 14.96,
+    "text": "من",
+    "type": "word",
+    "start": 14.72,
+    "logprob": 0
+   },
+   {
+    "end": 14.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.96,
+    "logprob": 0
+   },
+   {
+    "end": 15.44,
+    "text": "تلات",
+    "type": "word",
+    "start": 14.96,
+    "logprob": 0
+   },
+   {
+    "end": 15.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.44,
+    "logprob": 0
+   },
+   {
+    "end": 15.76,
+    "text": "عيش",
+    "type": "word",
+    "start": 15.44,
+    "logprob": 0
+   },
+   {
+    "end": 15.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.76,
+    "logprob": 0
+   },
+   {
+    "end": 16.56,
+    "text": "خشب",
+    "type": "word",
+    "start": 15.76,
+    "logprob": 0
+   },
+   {
+    "end": 16.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 16.56,
+    "logprob": 0
+   },
+   {
+    "end": 17.6,
+    "text": "والحشيش",
+    "type": "word",
+    "start": 16.56,
+    "logprob": 0
+   },
+   {
+    "end": 17.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.6,
+    "logprob": 0
+   },
+   {
+    "end": 17.76,
+    "text": "من",
+    "type": "word",
+    "start": 17.6,
+    "logprob": 0
+   },
+   {
+    "end": 17.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.76,
+    "logprob": 0
+   },
+   {
+    "end": 18.24,
+    "text": "تاجر",
+    "type": "word",
+    "start": 17.76,
+    "logprob": 0
+   },
+   {
+    "end": 18.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 18.24,
+    "logprob": 0
+   },
+   {
+    "end": 18.48,
+    "text": "تقيل",
+    "type": "word",
+    "start": 18.24,
+    "logprob": 0
+   },
+   {
+    "end": 18.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 18.48,
+    "logprob": 0
+   },
+   {
+    "end": 18.56,
+    "text": "من",
+    "type": "word",
+    "start": 18.48,
+    "logprob": 0
+   },
+   {
+    "end": 18.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 18.56,
+    "logprob": 0
+   },
+   {
+    "end": 18.72,
+    "text": "اسكندرية",
+    "type": "word",
+    "start": 18.56,
+    "logprob": 0
+   },
+   {
+    "end": 18.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 18.72,
+    "logprob": 0
+   },
+   {
+    "end": 18.96,
+    "text": "بيقضي",
+    "type": "word",
+    "start": 18.72,
+    "logprob": 0
+   },
+   {
+    "end": 18.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 18.96,
+    "logprob": 0
+   },
+   {
+    "end": 19.68,
+    "text": "ليلة",
+    "type": "word",
+    "start": 18.96,
+    "logprob": 0
+   },
+   {
+    "end": 19.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 19.68,
+    "logprob": 0
+   },
+   {
+    "end": 19.84,
+    "text": "الخميس",
+    "type": "word",
+    "start": 19.68,
+    "logprob": 0
+   },
+   {
+    "end": 20.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 19.84,
+    "logprob": 0
+   },
+   {
+    "end": 20.88,
+    "text": "في",
+    "type": "word",
+    "start": 20.8,
+    "logprob": 0
+   },
+   {
+    "end": 20.88,
+    "text": " ",
+    "type": "spacing",
+    "start": 20.88,
+    "logprob": 0
+   },
+   {
+    "end": 21.28,
+    "text": "كازينو",
+    "type": "word",
+    "start": 20.88,
+    "logprob": 0
+   },
+   {
+    "end": 21.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 21.28,
+    "logprob": 0
+   },
+   {
+    "end": 21.44,
+    "text": "في",
+    "type": "word",
+    "start": 21.28,
+    "logprob": 0
+   },
+   {
+    "end": 21.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 21.44,
+    "logprob": 0
+   },
+   {
+    "end": 21.6,
+    "text": "شارع",
+    "type": "word",
+    "start": 21.44,
+    "logprob": 0
+   },
+   {
+    "end": 21.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 21.6,
+    "logprob": 0
+   },
+   {
+    "end": 22,
+    "text": "الهرم",
+    "type": "word",
+    "start": 21.76,
+    "logprob": 0
+   },
+   {
+    "end": 22.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 22,
+    "logprob": 0
+   },
+   {
+    "end": 23.04,
+    "text": "يخلص",
+    "type": "word",
+    "start": 22.48,
+    "logprob": 0
+   },
+   {
+    "end": 23.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 23.04,
+    "logprob": 0
+   },
+   {
+    "end": 23.12,
+    "text": "ربع",
+    "type": "word",
+    "start": 23.04,
+    "logprob": 0
+   },
+   {
+    "end": 23.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 23.12,
+    "logprob": 0
+   },
+   {
+    "end": 23.44,
+    "text": "طن",
+    "type": "word",
+    "start": 23.12,
+    "logprob": 0
+   },
+   {
+    "end": 23.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 23.44,
+    "logprob": 0
+   },
+   {
+    "end": 23.92,
+    "text": "حشيش",
+    "type": "word",
+    "start": 23.44,
+    "logprob": 0
+   },
+   {
+    "end": 23.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 23.92,
+    "logprob": 0
+   },
+   {
+    "end": 24,
+    "text": "في",
+    "type": "word",
+    "start": 23.92,
+    "logprob": 0
+   },
+   {
+    "end": 24,
+    "text": " ",
+    "type": "spacing",
+    "start": 24,
+    "logprob": 0
+   },
+   {
+    "end": 24.32,
+    "text": "ربع",
+    "type": "word",
+    "start": 24,
+    "logprob": 0
+   },
+   {
+    "end": 24.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 24.32,
+    "logprob": 0
+   },
+   {
+    "end": 25.12,
+    "text": "ساعة",
+    "type": "word",
+    "start": 24.32,
+    "logprob": 0
+   },
+   {
+    "end": 25.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 25.12,
+    "logprob": 0
+   },
+   {
+    "end": 25.6,
+    "text": "ويكمل",
+    "type": "word",
+    "start": 25.12,
+    "logprob": 0
+   },
+   {
+    "end": 25.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 25.6,
+    "logprob": 0
+   },
+   {
+    "end": 26.08,
+    "text": "صهرته",
+    "type": "word",
+    "start": 25.6,
+    "logprob": 0
+   },
+   {
+    "end": 26.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 26.08,
+    "logprob": 0
+   },
+   {
+    "end": 26.8,
+    "text": "للصبح",
+    "type": "word",
+    "start": 26.08,
+    "logprob": 0
+   },
+   {
+    "end": 26.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 26.8,
+    "logprob": 0
+   },
+   {
+    "end": 27.12,
+    "text": "ويرجع",
+    "type": "word",
+    "start": 26.8,
+    "logprob": 0
+   },
+   {
+    "end": 27.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 27.12,
+    "logprob": 0
+   },
+   {
+    "end": 27.76,
+    "text": "اسكندرية",
+    "type": "word",
+    "start": 27.12,
+    "logprob": 0
+   }
+  ],
+  "language_code": "ara",
+  "transcription_id": "BgmqwF5a5p1W8x4OBiJd",
+  "audio_duration_secs": 27.812125,
+  "language_probability": 1
+ },
+ "created_at": "2026-12-20T13:53:38.14191Z",
+ "updated_at": "2026-12-20T13:53:46.093638Z"
+}

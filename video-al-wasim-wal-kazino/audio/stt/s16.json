@@ -1,0 +1,558 @@
+{
+ "task_id": "840ef7ff-4cb4-4046-ae9d-47774d41aa87",
+ "status": "completed",
+ "progress": 100,
+ "filename": "s16.mp3",
+ "audio_duration_secs": 18.076,
+ "credits_deducted": 5,
+ "result": {
+  "text": "ولما سألته ليه؟ شتم وقال الضباط اللي واقفين في الأكمنة بالليل مكفرن العربيات تفتيش ودي شهادة من تاجر كبير إن الضابط اللي واقف في كمين بالليل حتى لو ما ظبطش ولا قضية بيرفع سعر المخدرات وبيضيق الخناق على التجار.",
+  "words": [
+   {
+    "end": 0.48,
+    "text": "ولما",
+    "type": "word",
+    "start": 0.16,
+    "logprob": 0
+   },
+   {
+    "end": 0.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.48,
+    "logprob": 0
+   },
+   {
+    "end": 0.96,
+    "text": "سألته",
+    "type": "word",
+    "start": 0.48,
+    "logprob": 0
+   },
+   {
+    "end": 1.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.96,
+    "logprob": 0
+   },
+   {
+    "end": 1.6,
+    "text": "ليه",
+    "type": "word",
+    "start": 1.28,
+    "logprob": 0
+   },
+   {
+    "end": 2,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.6,
+    "logprob": 0
+   },
+   {
+    "end": 2.48,
+    "text": "شتم",
+    "type": "word",
+    "start": 2,
+    "logprob": 0
+   },
+   {
+    "end": 2.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.48,
+    "logprob": 0
+   },
+   {
+    "end": 3.28,
+    "text": "وقال",
+    "type": "word",
+    "start": 2.8,
+    "logprob": 0
+   },
+   {
+    "end": 3.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.28,
+    "logprob": 0
+   },
+   {
+    "end": 3.84,
+    "text": "الضباط",
+    "type": "word",
+    "start": 3.6,
+    "logprob": 0
+   },
+   {
+    "end": 3.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.84,
+    "logprob": 0
+   },
+   {
+    "end": 3.92,
+    "text": "اللي",
+    "type": "word",
+    "start": 3.84,
+    "logprob": 0
+   },
+   {
+    "end": 3.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.92,
+    "logprob": 0
+   },
+   {
+    "end": 4.8,
+    "text": "واقفين",
+    "type": "word",
+    "start": 3.92,
+    "logprob": 0
+   },
+   {
+    "end": 4.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.8,
+    "logprob": 0
+   },
+   {
+    "end": 4.8,
+    "text": "في",
+    "type": "word",
+    "start": 4.8,
+    "logprob": 0
+   },
+   {
+    "end": 4.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.8,
+    "logprob": 0
+   },
+   {
+    "end": 4.96,
+    "text": "الأكمنة",
+    "type": "word",
+    "start": 4.8,
+    "logprob": 0
+   },
+   {
+    "end": 5.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.96,
+    "logprob": 0
+   },
+   {
+    "end": 5.84,
+    "text": "بالليل",
+    "type": "word",
+    "start": 5.04,
+    "logprob": 0
+   },
+   {
+    "end": 5.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.84,
+    "logprob": 0
+   },
+   {
+    "end": 6.4,
+    "text": "مكفرن",
+    "type": "word",
+    "start": 5.84,
+    "logprob": 0
+   },
+   {
+    "end": 6.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.4,
+    "logprob": 0
+   },
+   {
+    "end": 7.04,
+    "text": "العربيات",
+    "type": "word",
+    "start": 6.4,
+    "logprob": 0
+   },
+   {
+    "end": 7.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.04,
+    "logprob": 0
+   },
+   {
+    "end": 8,
+    "text": "تفتيش",
+    "type": "word",
+    "start": 7.04,
+    "logprob": 0
+   },
+   {
+    "end": 8,
+    "text": " ",
+    "type": "spacing",
+    "start": 8,
+    "logprob": 0
+   },
+   {
+    "end": 8.24,
+    "text": "ودي",
+    "type": "word",
+    "start": 8,
+    "logprob": 0
+   },
+   {
+    "end": 8.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.24,
+    "logprob": 0
+   },
+   {
+    "end": 8.56,
+    "text": "شهادة",
+    "type": "word",
+    "start": 8.24,
+    "logprob": 0
+   },
+   {
+    "end": 8.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.56,
+    "logprob": 0
+   },
+   {
+    "end": 8.72,
+    "text": "من",
+    "type": "word",
+    "start": 8.56,
+    "logprob": 0
+   },
+   {
+    "end": 8.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.72,
+    "logprob": 0
+   },
+   {
+    "end": 9.52,
+    "text": "تاجر",
+    "type": "word",
+    "start": 8.72,
+    "logprob": 0
+   },
+   {
+    "end": 9.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.52,
+    "logprob": 0
+   },
+   {
+    "end": 9.92,
+    "text": "كبير",
+    "type": "word",
+    "start": 9.52,
+    "logprob": 0
+   },
+   {
+    "end": 9.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.92,
+    "logprob": 0
+   },
+   {
+    "end": 10,
+    "text": "إن",
+    "type": "word",
+    "start": 9.92,
+    "logprob": 0
+   },
+   {
+    "end": 10,
+    "text": " ",
+    "type": "spacing",
+    "start": 10,
+    "logprob": 0
+   },
+   {
+    "end": 10.56,
+    "text": "الضابط",
+    "type": "word",
+    "start": 10,
+    "logprob": 0
+   },
+   {
+    "end": 10.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.56,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": "اللي",
+    "type": "word",
+    "start": 10.56,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": "واقف",
+    "type": "word",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": "في",
+    "type": "word",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.44,
+    "text": "كمين",
+    "type": "word",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.44,
+    "logprob": 0
+   },
+   {
+    "end": 12,
+    "text": "بالليل",
+    "type": "word",
+    "start": 11.44,
+    "logprob": 0
+   },
+   {
+    "end": 12.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 12,
+    "logprob": 0
+   },
+   {
+    "end": 12.8,
+    "text": "حتى",
+    "type": "word",
+    "start": 12.32,
+    "logprob": 0
+   },
+   {
+    "end": 12.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.8,
+    "logprob": 0
+   },
+   {
+    "end": 12.8,
+    "text": "لو",
+    "type": "word",
+    "start": 12.8,
+    "logprob": 0
+   },
+   {
+    "end": 12.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.8,
+    "logprob": 0
+   },
+   {
+    "end": 12.96,
+    "text": "ما",
+    "type": "word",
+    "start": 12.8,
+    "logprob": 0
+   },
+   {
+    "end": 12.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.96,
+    "logprob": 0
+   },
+   {
+    "end": 13.44,
+    "text": "ظبطش",
+    "type": "word",
+    "start": 12.96,
+    "logprob": 0
+   },
+   {
+    "end": 13.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.44,
+    "logprob": 0
+   },
+   {
+    "end": 13.6,
+    "text": "ولا",
+    "type": "word",
+    "start": 13.44,
+    "logprob": 0
+   },
+   {
+    "end": 13.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.6,
+    "logprob": 0
+   },
+   {
+    "end": 14.08,
+    "text": "قضية",
+    "type": "word",
+    "start": 13.68,
+    "logprob": 0
+   },
+   {
+    "end": 14.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.08,
+    "logprob": 0
+   },
+   {
+    "end": 14.88,
+    "text": "بيرفع",
+    "type": "word",
+    "start": 14.48,
+    "logprob": 0
+   },
+   {
+    "end": 14.88,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.88,
+    "logprob": 0
+   },
+   {
+    "end": 15.2,
+    "text": "سعر",
+    "type": "word",
+    "start": 14.88,
+    "logprob": 0
+   },
+   {
+    "end": 15.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.2,
+    "logprob": 0
+   },
+   {
+    "end": 15.68,
+    "text": "المخدرات",
+    "type": "word",
+    "start": 15.2,
+    "logprob": 0
+   },
+   {
+    "end": 15.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.68,
+    "logprob": 0
+   },
+   {
+    "end": 16.32,
+    "text": "وبيضيق",
+    "type": "word",
+    "start": 15.68,
+    "logprob": 0
+   },
+   {
+    "end": 16.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 16.32,
+    "logprob": 0
+   },
+   {
+    "end": 17.2,
+    "text": "الخناق",
+    "type": "word",
+    "start": 16.32,
+    "logprob": 0
+   },
+   {
+    "end": 17.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.2,
+    "logprob": 0
+   },
+   {
+    "end": 17.36,
+    "text": "على",
+    "type": "word",
+    "start": 17.2,
+    "logprob": 0
+   },
+   {
+    "end": 17.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.36,
+    "logprob": 0
+   },
+   {
+    "end": 18,
+    "text": "التجار",
+    "type": "word",
+    "start": 17.44,
+    "logprob": 0
+   }
+  ],
+  "language_code": "ara",
+  "transcription_id": "MgrVeZ0AxFNOl2Mj7GVj",
+  "audio_duration_secs": 18.0495,
+  "language_probability": 1
+ },
+ "created_at": "2026-12-20T13:51:20.453181Z",
+ "updated_at": "2026-12-20T13:51:38.896527Z"
+}

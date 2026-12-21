@@ -1,0 +1,712 @@
+{
+ "task_id": "eca7f592-7cc0-4e71-88e8-2287d4a8c0e6",
+ "status": "completed",
+ "progress": 100,
+ "filename": "s11.mp3",
+ "audio_duration_secs": 24.215,
+ "credits_deducted": 7,
+ "result": {
+  "text": "المأمورية الأولى، القبض على تاجر جوا سوق شعبي وهو شغال. ودي استحالة أمنية، السوق مليان ناس، وستات بتبيع خضار وسمك، ولو طلعت طلقة واحدة، ممكن بريئي يموت. علشان كده، اشتغلت تلات جهات مع بعض، مكافحة مخدرات الجيزة، ومكافحة مخدرات القاهرة، والإدارة العامة. والخطة كانت، نهجم الفجر، قبل ما السوق يتنصب.",
+  "words": [
+   {
+    "end": 0.8,
+    "text": "المأمورية",
+    "type": "word",
+    "start": 0.08,
+    "logprob": 0
+   },
+   {
+    "end": 0.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.8,
+    "logprob": 0
+   },
+   {
+    "end": 0.8,
+    "text": "الأولى",
+    "type": "word",
+    "start": 0.8,
+    "logprob": 0
+   },
+   {
+    "end": 0.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.8,
+    "logprob": 0
+   },
+   {
+    "end": 1.84,
+    "text": "القبض",
+    "type": "word",
+    "start": 0.8,
+    "logprob": 0
+   },
+   {
+    "end": 1.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.84,
+    "logprob": 0
+   },
+   {
+    "end": 2.08,
+    "text": "على",
+    "type": "word",
+    "start": 1.84,
+    "logprob": 0
+   },
+   {
+    "end": 2.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.08,
+    "logprob": 0
+   },
+   {
+    "end": 2.56,
+    "text": "تاجر",
+    "type": "word",
+    "start": 2.08,
+    "logprob": 0
+   },
+   {
+    "end": 2.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.56,
+    "logprob": 0
+   },
+   {
+    "end": 2.8,
+    "text": "جوا",
+    "type": "word",
+    "start": 2.56,
+    "logprob": 0
+   },
+   {
+    "end": 2.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.8,
+    "logprob": 0
+   },
+   {
+    "end": 3.04,
+    "text": "سوق",
+    "type": "word",
+    "start": 2.8,
+    "logprob": 0
+   },
+   {
+    "end": 3.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.04,
+    "logprob": 0
+   },
+   {
+    "end": 3.44,
+    "text": "شعبي",
+    "type": "word",
+    "start": 3.04,
+    "logprob": 0
+   },
+   {
+    "end": 3.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.44,
+    "logprob": 0
+   },
+   {
+    "end": 3.68,
+    "text": "وهو",
+    "type": "word",
+    "start": 3.44,
+    "logprob": 0
+   },
+   {
+    "end": 3.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.68,
+    "logprob": 0
+   },
+   {
+    "end": 4.08,
+    "text": "شغال",
+    "type": "word",
+    "start": 3.68,
+    "logprob": 0
+   },
+   {
+    "end": 4.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.08,
+    "logprob": 0
+   },
+   {
+    "end": 4.72,
+    "text": "ودي",
+    "type": "word",
+    "start": 4.56,
+    "logprob": 0
+   },
+   {
+    "end": 4.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.72,
+    "logprob": 0
+   },
+   {
+    "end": 5.2,
+    "text": "استحالة",
+    "type": "word",
+    "start": 4.72,
+    "logprob": 0
+   },
+   {
+    "end": 5.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.2,
+    "logprob": 0
+   },
+   {
+    "end": 5.76,
+    "text": "أمنية",
+    "type": "word",
+    "start": 5.2,
+    "logprob": 0
+   },
+   {
+    "end": 6.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.76,
+    "logprob": 0
+   },
+   {
+    "end": 6.4,
+    "text": "السوق",
+    "type": "word",
+    "start": 6.08,
+    "logprob": 0
+   },
+   {
+    "end": 6.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.4,
+    "logprob": 0
+   },
+   {
+    "end": 6.8,
+    "text": "مليان",
+    "type": "word",
+    "start": 6.4,
+    "logprob": 0
+   },
+   {
+    "end": 6.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.8,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": "ناس",
+    "type": "word",
+    "start": 6.8,
+    "logprob": 0
+   },
+   {
+    "end": 7.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 8,
+    "text": "وستات",
+    "type": "word",
+    "start": 7.6,
+    "logprob": 0
+   },
+   {
+    "end": 8.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 8,
+    "logprob": 0
+   },
+   {
+    "end": 8.24,
+    "text": "بتبيع",
+    "type": "word",
+    "start": 8.16,
+    "logprob": 0
+   },
+   {
+    "end": 8.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.24,
+    "logprob": 0
+   },
+   {
+    "end": 8.32,
+    "text": "خضار",
+    "type": "word",
+    "start": 8.24,
+    "logprob": 0
+   },
+   {
+    "end": 8.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.32,
+    "logprob": 0
+   },
+   {
+    "end": 8.32,
+    "text": "وسمك",
+    "type": "word",
+    "start": 8.32,
+    "logprob": 0
+   },
+   {
+    "end": 8.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.32,
+    "logprob": 0
+   },
+   {
+    "end": 8.96,
+    "text": "ولو",
+    "type": "word",
+    "start": 8.32,
+    "logprob": 0
+   },
+   {
+    "end": 8.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.96,
+    "logprob": 0
+   },
+   {
+    "end": 10.24,
+    "text": "طلعت",
+    "type": "word",
+    "start": 8.96,
+    "logprob": 0
+   },
+   {
+    "end": 10.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.24,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": "طلقة",
+    "type": "word",
+    "start": 10.4,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.44,
+    "text": "واحدة",
+    "type": "word",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.44,
+    "logprob": 0
+   },
+   {
+    "end": 12.16,
+    "text": "ممكن",
+    "type": "word",
+    "start": 11.44,
+    "logprob": 0
+   },
+   {
+    "end": 12.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.16,
+    "logprob": 0
+   },
+   {
+    "end": 12.16,
+    "text": "بريئي",
+    "type": "word",
+    "start": 12.16,
+    "logprob": 0
+   },
+   {
+    "end": 12.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.16,
+    "logprob": 0
+   },
+   {
+    "end": 12.32,
+    "text": "يموت",
+    "type": "word",
+    "start": 12.16,
+    "logprob": 0
+   },
+   {
+    "end": 12.88,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.32,
+    "logprob": 0
+   },
+   {
+    "end": 13.6,
+    "text": "علشان",
+    "type": "word",
+    "start": 12.88,
+    "logprob": 0
+   },
+   {
+    "end": 13.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.6,
+    "logprob": 0
+   },
+   {
+    "end": 14.48,
+    "text": "كده",
+    "type": "word",
+    "start": 13.6,
+    "logprob": 0
+   },
+   {
+    "end": 14.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.48,
+    "logprob": 0
+   },
+   {
+    "end": 14.72,
+    "text": "اشتغلت",
+    "type": "word",
+    "start": 14.48,
+    "logprob": 0
+   },
+   {
+    "end": 14.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.72,
+    "logprob": 0
+   },
+   {
+    "end": 15.04,
+    "text": "تلات",
+    "type": "word",
+    "start": 14.72,
+    "logprob": 0
+   },
+   {
+    "end": 15.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.04,
+    "logprob": 0
+   },
+   {
+    "end": 15.04,
+    "text": "جهات",
+    "type": "word",
+    "start": 15.04,
+    "logprob": 0
+   },
+   {
+    "end": 15.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.04,
+    "logprob": 0
+   },
+   {
+    "end": 15.2,
+    "text": "مع",
+    "type": "word",
+    "start": 15.04,
+    "logprob": 0
+   },
+   {
+    "end": 15.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.2,
+    "logprob": 0
+   },
+   {
+    "end": 15.76,
+    "text": "بعض",
+    "type": "word",
+    "start": 15.2,
+    "logprob": 0
+   },
+   {
+    "end": 15.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.76,
+    "logprob": 0
+   },
+   {
+    "end": 16.08,
+    "text": "مكافحة",
+    "type": "word",
+    "start": 15.76,
+    "logprob": 0
+   },
+   {
+    "end": 16.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 16.08,
+    "logprob": 0
+   },
+   {
+    "end": 16.72,
+    "text": "مخدرات",
+    "type": "word",
+    "start": 16.08,
+    "logprob": 0
+   },
+   {
+    "end": 16.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 16.72,
+    "logprob": 0
+   },
+   {
+    "end": 17.6,
+    "text": "الجيزة",
+    "type": "word",
+    "start": 16.72,
+    "logprob": 0
+   },
+   {
+    "end": 17.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.6,
+    "logprob": 0
+   },
+   {
+    "end": 17.6,
+    "text": "ومكافحة",
+    "type": "word",
+    "start": 17.6,
+    "logprob": 0
+   },
+   {
+    "end": 17.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.6,
+    "logprob": 0
+   },
+   {
+    "end": 18.72,
+    "text": "مخدرات",
+    "type": "word",
+    "start": 17.6,
+    "logprob": 0
+   },
+   {
+    "end": 18.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 18.72,
+    "logprob": 0
+   },
+   {
+    "end": 19.44,
+    "text": "القاهرة",
+    "type": "word",
+    "start": 18.72,
+    "logprob": 0
+   },
+   {
+    "end": 19.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 19.44,
+    "logprob": 0
+   },
+   {
+    "end": 19.52,
+    "text": "والإدارة",
+    "type": "word",
+    "start": 19.44,
+    "logprob": 0
+   },
+   {
+    "end": 19.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 19.52,
+    "logprob": 0
+   },
+   {
+    "end": 19.52,
+    "text": "العامة",
+    "type": "word",
+    "start": 19.52,
+    "logprob": 0
+   },
+   {
+    "end": 19.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 19.52,
+    "logprob": 0
+   },
+   {
+    "end": 20.96,
+    "text": "والخطة",
+    "type": "word",
+    "start": 19.52,
+    "logprob": 0
+   },
+   {
+    "end": 20.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 20.96,
+    "logprob": 0
+   },
+   {
+    "end": 21.52,
+    "text": "كانت",
+    "type": "word",
+    "start": 20.96,
+    "logprob": 0
+   },
+   {
+    "end": 21.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 21.52,
+    "logprob": 0
+   },
+   {
+    "end": 22.16,
+    "text": "نهجم",
+    "type": "word",
+    "start": 21.76,
+    "logprob": 0
+   },
+   {
+    "end": 22.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 22.16,
+    "logprob": 0
+   },
+   {
+    "end": 22.48,
+    "text": "الفجر",
+    "type": "word",
+    "start": 22.16,
+    "logprob": 0
+   },
+   {
+    "end": 22.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 22.48,
+    "logprob": 0
+   },
+   {
+    "end": 22.72,
+    "text": "قبل",
+    "type": "word",
+    "start": 22.48,
+    "logprob": 0
+   },
+   {
+    "end": 23.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 22.72,
+    "logprob": 0
+   },
+   {
+    "end": 23.28,
+    "text": "ما",
+    "type": "word",
+    "start": 23.2,
+    "logprob": 0
+   },
+   {
+    "end": 23.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 23.28,
+    "logprob": 0
+   },
+   {
+    "end": 23.52,
+    "text": "السوق",
+    "type": "word",
+    "start": 23.28,
+    "logprob": 0
+   },
+   {
+    "end": 23.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 23.52,
+    "logprob": 0
+   },
+   {
+    "end": 24.08,
+    "text": "يتنصب",
+    "type": "word",
+    "start": 23.52,
+    "logprob": 0
+   }
+  ],
+  "language_code": "ara",
+  "transcription_id": "Jf8gsC4DJSuiOcMOMTLO",
+  "audio_duration_secs": 24.1804375,
+  "language_probability": 1
+ },
+ "created_at": "2026-12-20T13:51:18.30426Z",
+ "updated_at": "2026-12-20T13:51:29.306639Z"
+}

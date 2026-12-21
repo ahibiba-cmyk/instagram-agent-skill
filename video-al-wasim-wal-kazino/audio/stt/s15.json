@@ -1,0 +1,726 @@
+{
+ "task_id": "68586d7e-2ff3-4408-97f1-b036641e1c86",
+ "status": "completed",
+ "progress": 100,
+ "filename": "s15.mp3",
+ "audio_duration_secs": 23.562,
+ "credits_deducted": 7,
+ "result": {
+  "text": "وفعلاً قعدت تسهر معاه شهر كامل، كل خميس، لحد ما آمن لها، وبدأ يفرد عضلات ويحكي عن نفوذه في اسكندرية. ساعتها طلبت منه كرتونتين حشيش، وقالت إنها عايزة تكسب فيهم، فرد عليها بجملة تتحفر في التاريخ، لو هيجي ياخدهم من عندي في اسكندرية بكذا؟ ولو هجيبهم للقاهرة؟ الحتة هتزيد ألف جنيه.",
+  "words": [
+   {
+    "end": 0.8,
+    "text": "وفعلا",
+    "type": "word",
+    "start": 0,
+    "logprob": 0
+   },
+   {
+    "end": 0.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.8,
+    "logprob": 0
+   },
+   {
+    "end": 1.28,
+    "text": "قعدت",
+    "type": "word",
+    "start": 0.8,
+    "logprob": 0
+   },
+   {
+    "end": 1.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.28,
+    "logprob": 0
+   },
+   {
+    "end": 1.52,
+    "text": "تسهر",
+    "type": "word",
+    "start": 1.28,
+    "logprob": 0
+   },
+   {
+    "end": 1.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.52,
+    "logprob": 0
+   },
+   {
+    "end": 2.24,
+    "text": "معاه",
+    "type": "word",
+    "start": 1.52,
+    "logprob": 0
+   },
+   {
+    "end": 2.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.24,
+    "logprob": 0
+   },
+   {
+    "end": 2.32,
+    "text": "شهر",
+    "type": "word",
+    "start": 2.24,
+    "logprob": 0
+   },
+   {
+    "end": 2.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.32,
+    "logprob": 0
+   },
+   {
+    "end": 2.72,
+    "text": "كامل",
+    "type": "word",
+    "start": 2.32,
+    "logprob": 0
+   },
+   {
+    "end": 2.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.72,
+    "logprob": 0
+   },
+   {
+    "end": 3.28,
+    "text": "كل",
+    "type": "word",
+    "start": 2.96,
+    "logprob": 0
+   },
+   {
+    "end": 3.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.28,
+    "logprob": 0
+   },
+   {
+    "end": 4.32,
+    "text": "خميس",
+    "type": "word",
+    "start": 3.36,
+    "logprob": 0
+   },
+   {
+    "end": 4.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.32,
+    "logprob": 0
+   },
+   {
+    "end": 4.64,
+    "text": "لحد",
+    "type": "word",
+    "start": 4.32,
+    "logprob": 0
+   },
+   {
+    "end": 4.64,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.64,
+    "logprob": 0
+   },
+   {
+    "end": 4.88,
+    "text": "ما",
+    "type": "word",
+    "start": 4.64,
+    "logprob": 0
+   },
+   {
+    "end": 4.88,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.88,
+    "logprob": 0
+   },
+   {
+    "end": 5.04,
+    "text": "آمن",
+    "type": "word",
+    "start": 4.88,
+    "logprob": 0
+   },
+   {
+    "end": 5.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.04,
+    "logprob": 0
+   },
+   {
+    "end": 5.36,
+    "text": "لها",
+    "type": "word",
+    "start": 5.04,
+    "logprob": 0
+   },
+   {
+    "end": 5.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.36,
+    "logprob": 0
+   },
+   {
+    "end": 6.08,
+    "text": "وبدأ",
+    "type": "word",
+    "start": 5.84,
+    "logprob": 0
+   },
+   {
+    "end": 6.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.08,
+    "logprob": 0
+   },
+   {
+    "end": 6.48,
+    "text": "يفرد",
+    "type": "word",
+    "start": 6.24,
+    "logprob": 0
+   },
+   {
+    "end": 6.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.48,
+    "logprob": 0
+   },
+   {
+    "end": 6.72,
+    "text": "عضلات",
+    "type": "word",
+    "start": 6.48,
+    "logprob": 0
+   },
+   {
+    "end": 6.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.72,
+    "logprob": 0
+   },
+   {
+    "end": 7.44,
+    "text": "ويحكي",
+    "type": "word",
+    "start": 6.72,
+    "logprob": 0
+   },
+   {
+    "end": 7.52,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.44,
+    "logprob": 0
+   },
+   {
+    "end": 7.76,
+    "text": "عن",
+    "type": "word",
+    "start": 7.52,
+    "logprob": 0
+   },
+   {
+    "end": 7.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.76,
+    "logprob": 0
+   },
+   {
+    "end": 7.84,
+    "text": "نفوذه",
+    "type": "word",
+    "start": 7.76,
+    "logprob": 0
+   },
+   {
+    "end": 8.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.84,
+    "logprob": 0
+   },
+   {
+    "end": 8.8,
+    "text": "في",
+    "type": "word",
+    "start": 8.08,
+    "logprob": 0
+   },
+   {
+    "end": 8.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.8,
+    "logprob": 0
+   },
+   {
+    "end": 9.12,
+    "text": "اسكندرية",
+    "type": "word",
+    "start": 8.8,
+    "logprob": 0
+   },
+   {
+    "end": 9.12,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.12,
+    "logprob": 0
+   },
+   {
+    "end": 9.6,
+    "text": "ساعتها",
+    "type": "word",
+    "start": 9.12,
+    "logprob": 0
+   },
+   {
+    "end": 9.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.6,
+    "logprob": 0
+   },
+   {
+    "end": 9.92,
+    "text": "طلبت",
+    "type": "word",
+    "start": 9.6,
+    "logprob": 0
+   },
+   {
+    "end": 9.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.92,
+    "logprob": 0
+   },
+   {
+    "end": 10.16,
+    "text": "منه",
+    "type": "word",
+    "start": 9.92,
+    "logprob": 0
+   },
+   {
+    "end": 10.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.16,
+    "logprob": 0
+   },
+   {
+    "end": 11.6,
+    "text": "كرتونتين",
+    "type": "word",
+    "start": 10.16,
+    "logprob": 0
+   },
+   {
+    "end": 11.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.6,
+    "logprob": 0
+   },
+   {
+    "end": 11.6,
+    "text": "حشيش",
+    "type": "word",
+    "start": 11.6,
+    "logprob": 0
+   },
+   {
+    "end": 11.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.6,
+    "logprob": 0
+   },
+   {
+    "end": 11.92,
+    "text": "وقالت",
+    "type": "word",
+    "start": 11.6,
+    "logprob": 0
+   },
+   {
+    "end": 11.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.92,
+    "logprob": 0
+   },
+   {
+    "end": 12.24,
+    "text": "إنها",
+    "type": "word",
+    "start": 11.92,
+    "logprob": 0
+   },
+   {
+    "end": 12.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.24,
+    "logprob": 0
+   },
+   {
+    "end": 12.72,
+    "text": "عايزة",
+    "type": "word",
+    "start": 12.24,
+    "logprob": 0
+   },
+   {
+    "end": 12.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.72,
+    "logprob": 0
+   },
+   {
+    "end": 12.96,
+    "text": "تكسب",
+    "type": "word",
+    "start": 12.72,
+    "logprob": 0
+   },
+   {
+    "end": 13.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.96,
+    "logprob": 0
+   },
+   {
+    "end": 13.44,
+    "text": "فيهم",
+    "type": "word",
+    "start": 13.44,
+    "logprob": 0
+   },
+   {
+    "end": 13.44,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.44,
+    "logprob": 0
+   },
+   {
+    "end": 13.76,
+    "text": "فرد",
+    "type": "word",
+    "start": 13.44,
+    "logprob": 0
+   },
+   {
+    "end": 13.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.76,
+    "logprob": 0
+   },
+   {
+    "end": 14.24,
+    "text": "عليها",
+    "type": "word",
+    "start": 13.76,
+    "logprob": 0
+   },
+   {
+    "end": 14.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.24,
+    "logprob": 0
+   },
+   {
+    "end": 14.8,
+    "text": "بجملة",
+    "type": "word",
+    "start": 14.24,
+    "logprob": 0
+   },
+   {
+    "end": 14.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.8,
+    "logprob": 0
+   },
+   {
+    "end": 15.68,
+    "text": "تتحفر",
+    "type": "word",
+    "start": 14.8,
+    "logprob": 0
+   },
+   {
+    "end": 15.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.68,
+    "logprob": 0
+   },
+   {
+    "end": 15.68,
+    "text": "في",
+    "type": "word",
+    "start": 15.68,
+    "logprob": 0
+   },
+   {
+    "end": 15.68,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.68,
+    "logprob": 0
+   },
+   {
+    "end": 16.32,
+    "text": "التاريخ",
+    "type": "word",
+    "start": 15.68,
+    "logprob": 0
+   },
+   {
+    "end": 16.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 16.32,
+    "logprob": 0
+   },
+   {
+    "end": 16.48,
+    "text": "لو",
+    "type": "word",
+    "start": 16.32,
+    "logprob": 0
+   },
+   {
+    "end": 16.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 16.48,
+    "logprob": 0
+   },
+   {
+    "end": 16.88,
+    "text": "هيجي",
+    "type": "word",
+    "start": 16.48,
+    "logprob": 0
+   },
+   {
+    "end": 16.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 16.88,
+    "logprob": 0
+   },
+   {
+    "end": 17.2,
+    "text": "ياخدهم",
+    "type": "word",
+    "start": 16.96,
+    "logprob": 0
+   },
+   {
+    "end": 17.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.2,
+    "logprob": 0
+   },
+   {
+    "end": 17.36,
+    "text": "من",
+    "type": "word",
+    "start": 17.2,
+    "logprob": 0
+   },
+   {
+    "end": 17.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.36,
+    "logprob": 0
+   },
+   {
+    "end": 17.6,
+    "text": "عندي",
+    "type": "word",
+    "start": 17.36,
+    "logprob": 0
+   },
+   {
+    "end": 17.6,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.6,
+    "logprob": 0
+   },
+   {
+    "end": 17.68,
+    "text": "في",
+    "type": "word",
+    "start": 17.6,
+    "logprob": 0
+   },
+   {
+    "end": 18,
+    "text": " ",
+    "type": "spacing",
+    "start": 17.68,
+    "logprob": 0
+   },
+   {
+    "end": 18.8,
+    "text": "اسكندرية",
+    "type": "word",
+    "start": 18,
+    "logprob": 0
+   },
+   {
+    "end": 18.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 18.8,
+    "logprob": 0
+   },
+   {
+    "end": 19.2,
+    "text": "بكذا",
+    "type": "word",
+    "start": 18.8,
+    "logprob": 0
+   },
+   {
+    "end": 19.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 19.2,
+    "logprob": 0
+   },
+   {
+    "end": 20.08,
+    "text": "ولو",
+    "type": "word",
+    "start": 19.84,
+    "logprob": 0
+   },
+   {
+    "end": 20.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 20.08,
+    "logprob": 0
+   },
+   {
+    "end": 20.4,
+    "text": "هجيبهم",
+    "type": "word",
+    "start": 20.08,
+    "logprob": 0
+   },
+   {
+    "end": 20.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 20.4,
+    "logprob": 0
+   },
+   {
+    "end": 21.68,
+    "text": "للقاهرة",
+    "type": "word",
+    "start": 20.4,
+    "logprob": 0
+   },
+   {
+    "end": 21.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 21.68,
+    "logprob": 0
+   },
+   {
+    "end": 22.16,
+    "text": "الحتة",
+    "type": "word",
+    "start": 21.92,
+    "logprob": 0
+   },
+   {
+    "end": 22.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 22.16,
+    "logprob": 0
+   },
+   {
+    "end": 22.64,
+    "text": "هتزيد",
+    "type": "word",
+    "start": 22.4,
+    "logprob": 0
+   },
+   {
+    "end": 22.64,
+    "text": " ",
+    "type": "spacing",
+    "start": 22.64,
+    "logprob": 0
+   },
+   {
+    "end": 23.36,
+    "text": "ألف",
+    "type": "word",
+    "start": 22.64,
+    "logprob": 0
+   },
+   {
+    "end": 23.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 23.36,
+    "logprob": 0
+   },
+   {
+    "end": 23.36,
+    "text": "جنيه",
+    "type": "word",
+    "start": 23.36,
+    "logprob": 0
+   }
+  ],
+  "language_code": "ara",
+  "transcription_id": "cMVUe4giEAYzJ8F805Wv",
+  "audio_duration_secs": 23.517,
+  "language_probability": 1
+ },
+ "created_at": "2026-12-20T13:52:59.908516Z",
+ "updated_at": "2026-12-20T13:53:08.84002Z"
+}

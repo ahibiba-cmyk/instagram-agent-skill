@@ -1,0 +1,488 @@
+{
+ "task_id": "0af16eb8-c9bd-43c4-bacd-3d45a6ff93ed",
+ "status": "completed",
+ "progress": 100,
+ "filename": "s07.mp3",
+ "audio_duration_secs": 16.222,
+ "credits_deducted": 5,
+ "result": {
+  "text": "هنا وائل لقاها فرصته، هو مش هينفع ينزل بيع وشراء، يبقى ينزل مع السواق عين، خدوا عنوان البيت، وبدأت التحريات، وكانت المفاجأة التانية، صاحب البيت راجل غلبان، في حاله، بيربي عياله، وملقوش أي سوابق.",
+  "words": [
+   {
+    "end": 0.48,
+    "text": "هنا",
+    "type": "word",
+    "start": 0.16,
+    "logprob": 0
+   },
+   {
+    "end": 0.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.48,
+    "logprob": 0
+   },
+   {
+    "end": 0.8,
+    "text": "وائل",
+    "type": "word",
+    "start": 0.48,
+    "logprob": 0
+   },
+   {
+    "end": 0.8,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.8,
+    "logprob": 0
+   },
+   {
+    "end": 0.96,
+    "text": "لقاها",
+    "type": "word",
+    "start": 0.8,
+    "logprob": 0
+   },
+   {
+    "end": 1.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 0.96,
+    "logprob": 0
+   },
+   {
+    "end": 1.92,
+    "text": "فرصته",
+    "type": "word",
+    "start": 1.36,
+    "logprob": 0
+   },
+   {
+    "end": 1.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 1.92,
+    "logprob": 0
+   },
+   {
+    "end": 2.08,
+    "text": "هو",
+    "type": "word",
+    "start": 1.92,
+    "logprob": 0
+   },
+   {
+    "end": 2.08,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.08,
+    "logprob": 0
+   },
+   {
+    "end": 2.24,
+    "text": "مش",
+    "type": "word",
+    "start": 2.08,
+    "logprob": 0
+   },
+   {
+    "end": 2.24,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.24,
+    "logprob": 0
+   },
+   {
+    "end": 2.72,
+    "text": "هينفع",
+    "type": "word",
+    "start": 2.24,
+    "logprob": 0
+   },
+   {
+    "end": 2.72,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.72,
+    "logprob": 0
+   },
+   {
+    "end": 2.96,
+    "text": "ينزل",
+    "type": "word",
+    "start": 2.72,
+    "logprob": 0
+   },
+   {
+    "end": 2.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 2.96,
+    "logprob": 0
+   },
+   {
+    "end": 3.2,
+    "text": "بيع",
+    "type": "word",
+    "start": 2.96,
+    "logprob": 0
+   },
+   {
+    "end": 3.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.2,
+    "logprob": 0
+   },
+   {
+    "end": 3.52,
+    "text": "وشراء",
+    "type": "word",
+    "start": 3.2,
+    "logprob": 0
+   },
+   {
+    "end": 4,
+    "text": " ",
+    "type": "spacing",
+    "start": 3.52,
+    "logprob": 0
+   },
+   {
+    "end": 4,
+    "text": "يبقى",
+    "type": "word",
+    "start": 4,
+    "logprob": 0
+   },
+   {
+    "end": 4,
+    "text": " ",
+    "type": "spacing",
+    "start": 4,
+    "logprob": 0
+   },
+   {
+    "end": 4.4,
+    "text": "ينزل",
+    "type": "word",
+    "start": 4,
+    "logprob": 0
+   },
+   {
+    "end": 4.4,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.4,
+    "logprob": 0
+   },
+   {
+    "end": 4.56,
+    "text": "مع",
+    "type": "word",
+    "start": 4.4,
+    "logprob": 0
+   },
+   {
+    "end": 4.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.56,
+    "logprob": 0
+   },
+   {
+    "end": 4.96,
+    "text": "السواق",
+    "type": "word",
+    "start": 4.56,
+    "logprob": 0
+   },
+   {
+    "end": 4.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 4.96,
+    "logprob": 0
+   },
+   {
+    "end": 5.52,
+    "text": "عين",
+    "type": "word",
+    "start": 4.96,
+    "logprob": 0
+   },
+   {
+    "end": 5.92,
+    "text": " ",
+    "type": "spacing",
+    "start": 5.52,
+    "logprob": 0
+   },
+   {
+    "end": 6.16,
+    "text": "خدوا",
+    "type": "word",
+    "start": 5.92,
+    "logprob": 0
+   },
+   {
+    "end": 6.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.16,
+    "logprob": 0
+   },
+   {
+    "end": 6.4,
+    "text": "عنوان",
+    "type": "word",
+    "start": 6.16,
+    "logprob": 0
+   },
+   {
+    "end": 6.56,
+    "text": " ",
+    "type": "spacing",
+    "start": 6.4,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": "البيت",
+    "type": "word",
+    "start": 6.56,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": "وبدأت",
+    "type": "word",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 7.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 8.96,
+    "text": "التحريات",
+    "type": "word",
+    "start": 7.28,
+    "logprob": 0
+   },
+   {
+    "end": 8.96,
+    "text": " ",
+    "type": "spacing",
+    "start": 8.96,
+    "logprob": 0
+   },
+   {
+    "end": 9.28,
+    "text": "وكانت",
+    "type": "word",
+    "start": 8.96,
+    "logprob": 0
+   },
+   {
+    "end": 9.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.28,
+    "logprob": 0
+   },
+   {
+    "end": 9.84,
+    "text": "المفاجأة",
+    "type": "word",
+    "start": 9.28,
+    "logprob": 0
+   },
+   {
+    "end": 9.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 9.84,
+    "logprob": 0
+   },
+   {
+    "end": 10.24,
+    "text": "التانية",
+    "type": "word",
+    "start": 9.84,
+    "logprob": 0
+   },
+   {
+    "end": 10.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 10.24,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": "صاحب",
+    "type": "word",
+    "start": 10.48,
+    "logprob": 0
+   },
+   {
+    "end": 11.04,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.28,
+    "text": "البيت",
+    "type": "word",
+    "start": 11.04,
+    "logprob": 0
+   },
+   {
+    "end": 11.28,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.28,
+    "logprob": 0
+   },
+   {
+    "end": 11.52,
+    "text": "راجل",
+    "type": "word",
+    "start": 11.28,
+    "logprob": 0
+   },
+   {
+    "end": 11.76,
+    "text": " ",
+    "type": "spacing",
+    "start": 11.52,
+    "logprob": 0
+   },
+   {
+    "end": 12.16,
+    "text": "غلبان",
+    "type": "word",
+    "start": 11.76,
+    "logprob": 0
+   },
+   {
+    "end": 12.32,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.16,
+    "logprob": 0
+   },
+   {
+    "end": 12.48,
+    "text": "في",
+    "type": "word",
+    "start": 12.32,
+    "logprob": 0
+   },
+   {
+    "end": 12.48,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.48,
+    "logprob": 0
+   },
+   {
+    "end": 12.88,
+    "text": "حاله",
+    "type": "word",
+    "start": 12.48,
+    "logprob": 0
+   },
+   {
+    "end": 13.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 12.88,
+    "logprob": 0
+   },
+   {
+    "end": 13.52,
+    "text": "بيربي",
+    "type": "word",
+    "start": 13.2,
+    "logprob": 0
+   },
+   {
+    "end": 13.84,
+    "text": " ",
+    "type": "spacing",
+    "start": 13.52,
+    "logprob": 0
+   },
+   {
+    "end": 14.16,
+    "text": "عياله",
+    "type": "word",
+    "start": 13.84,
+    "logprob": 0
+   },
+   {
+    "end": 14.16,
+    "text": " ",
+    "type": "spacing",
+    "start": 14.16,
+    "logprob": 0
+   },
+   {
+    "end": 15.2,
+    "text": "وملقوش",
+    "type": "word",
+    "start": 14.16,
+    "logprob": 0
+   },
+   {
+    "end": 15.2,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.2,
+    "logprob": 0
+   },
+   {
+    "end": 15.36,
+    "text": "أي",
+    "type": "word",
+    "start": 15.2,
+    "logprob": 0
+   },
+   {
+    "end": 15.36,
+    "text": " ",
+    "type": "spacing",
+    "start": 15.36,
+    "logprob": 0
+   },
+   {
+    "end": 16.16,
+    "text": "سوابق",
+    "type": "word",
+    "start": 15.36,
+    "logprob": 0
+   }
+  ],
+  "language_code": "ara",
+  "transcription_id": "6xW3UicJlQQ3axbqaiVF",
+  "audio_duration_secs": 16.1760625,
+  "language_probability": 1
+ },
+ "created_at": "2026-12-20T13:51:16.515339Z",
+ "updated_at": "2026-12-20T13:51:26.891832Z"
+}
